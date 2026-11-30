@@ -1,13 +1,4 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Prévia interativa do eMenu para clientes, salão, cozinha e gestão.">
-<meta name="theme-color" content="#642518">
-<title>eMenu | Operação do restaurante</title>
-<style>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>eMenu | Operação do restaurante</title><style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
 :root{--bg:#fff8f1;--paper:#fff;--ink:#34231d;--muted:#68534a;--line:#eadad0;--accent:#b12e20;--accent-hover:#92261a;--lime:#ffe2cb;--soft:#fae8dc;--amber:#8a4d19;--rust:#9c493a;--nav:#642518;--radius:16px;font-family:'DM Sans',Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;color-scheme:light}
 *{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button,a,input,select,textarea{outline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent)}button{cursor:pointer}a{color:inherit}button:disabled{cursor:not-allowed;opacity:.5}h1,h2,h3,p{margin:0}h1,h2,h3,.wordmark,.metric strong{font-family:Manrope,'DM Sans',Arial,sans-serif}h1{font-size:clamp(1.85rem,4vw,2.55rem);letter-spacing:-.065em;line-height:1.1}h2{font-size:1.18rem;letter-spacing:-.04em;line-height:1.25}h3{font-size:1rem;letter-spacing:-.025em}small,.small{font-size:.84rem;color:var(--muted)}.muted{color:var(--muted)}.subtle{font-size:.9rem;color:var(--muted);line-height:1.5}.icon{width:19px;height:19px;display:inline-block;flex:none;vertical-align:middle}.skip{position:fixed;top:-5rem;left:1rem;z-index:100;background:white;padding:1rem}.skip:focus{top:1rem}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.spread{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.stack{display:grid;gap:12px}.align-start{align-items:flex-start}.grow{flex:1;min-width:0}.nowrap{white-space:nowrap}.pad{padding:18px}.hide{display:none!important}
@@ -148,29 +139,7 @@ main:focus{outline:0}.pagehead h1{overflow-wrap:anywhere}
 .playlist-drag-active { overflow-anchor: none; }
 .playlist-row.playlist-drop-slot { position: relative; background: #fff0e3; outline: 2px dashed #b12e20; outline-offset: -3px; }
 .playlist-drop-slot > * { visibility: hidden; }
-.playlist-drop-slot::after { content: attr(data-drop-position); position: absolute; inset: 0; display: grid; place-items: center; color: #92261a; font-size: .86rem; font-weight: 700; pointer-events: none; }
-.playlist-row.playlist-drag-preview { position: fixed; top: 0; left: 0; z-index: 1000; list-style: none; margin: 0; background: #fff; outline: 2px solid #b12e20; outline-offset: -2px; border-radius: 9px; box-shadow: 0 10px 32px #64251840; pointer-events: none; opacity: .97; will-change: transform; }
-.playlist-drag-preview .playlist-handle { cursor: grabbing; background: #ffd9bb; }
-@media(max-width:1100px) {
-  .catalog-playlists { grid-template-columns: minmax(0, 1fr); }
-  .catalog-playlists [data-playlist-kind="categories"] { max-height: 220px; }
-}
-@media(max-width:650px) {
-  .product-playlist-row { grid-template-columns: 35px 18px 42px minmax(0, 1fr) auto; gap: 7px; }
-  .playlist-column-head, .playlist-visibility { display: none; }
-  .product-playlist-row .playlist-actions { grid-column: 4 / -1; justify-content: flex-end; }
-  .playlist-title small { white-space: normal; }
-  .category-playlist-row { grid-template-columns: 35px 18px minmax(0, 1fr) auto; }
-  .playlist-row { padding-inline: 9px; }
-  .playlist-actions { gap: 4px; }
-}
-.app-layout { min-height: 100vh; }
-.app-header { background: #642518; color: #fff0e5; }
-.app-header-inner { max-width: 1600px; margin: auto; padding: 12px clamp(16px, 2.6vw, 38px); display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-.app-brand { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; }
-.app-restaurant { font-size: .92rem; font-weight: 600; overflow-wrap: anywhere; }
-.app-header-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-left: auto; }
-.app-header .role { color: #fff0e5; }
+.playlist-drop-slot::after { contader .role { color: #fff0e5; }
 .app-header .demo { background: #7a3829; color: #ffe2cb; }
 .app-header .client-shortcut { background: #7a3829; color: #fff0e5; border-color: #ab6955; }
 .app-header .client-shortcut:hover { background: #8c4430; }
@@ -179,294 +148,18 @@ main:focus{outline:0}.pagehead h1{overflow-wrap:anywhere}
 .app-nav .navlink .icon { width: 17px; height: 17px; }
 .app-layout main.work { width: 100%; }
 .overview-grid { display: grid; gap: 15px; align-items: start; }
-.overview-secondary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 15px; align-items: start; }
-.overview-secondary .table-preview { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.overview-grid .board.compact { gap: 12px; padding: 12px; }
-.overview-grid .ticket { padding: 12px; }
-@media(max-width:730px) {
-  .app-header-inner { gap: 9px; padding-block: 10px; }
-  .app-header-actions { gap: 7px; }
-  .app-header .role>span:first-child { display: none; }
-  .app-nav { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 10px; }
-  .app-nav .navlink { white-space: nowrap; }
-  .app-restaurant { flex: 1; }
-  .app-header-actions { width: 100%; justify-content: space-between; }
-  .overview-secondary { grid-template-columns: minmax(0, 1fr); }
-}
-@media(max-width:490px) {
-  .overview-grid .board.compact { grid-template-columns: minmax(0, 1fr); }
-  .overview-secondary .table-preview { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .app-header .client-shortcut { font-size: .8rem; padding: 7px 9px; }
-}
-@media(max-width: 670px) {
-  .queue-board { grid-template-columns: minmax(0, 1fr); gap: 9px; padding: 10px; }
-  .queue-list-head { display: none; }
-  .queue-list-row { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 8px; align-items: start; }
-  .queue-mobile-label { position: static; display: block; inline-size: auto; block-size: auto; clip-path: none; white-space: normal; font-size: .74rem; color: var(--muted); }
-}
-
-
-</style>
-
-
-
-</head>
-<body>
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<div id="app"></div>
-<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
-<div id="announcement" class="toast" role="status" aria-live="polite"></div>
-<script>
-'use strict';
-const photos={
-  burger:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1450&q=80',
-  fries:'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=360&q=75',
-  lemonade:'https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=360&q=75',
-  dessert:'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=360&q=75',
-  sandwich:'https://images.unsplash.com/photo-1550317138-10000687a72b?auto=format&fit=crop&w=360&q=75',
-  coffee:'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=360&q=75'
-};
-const roles={
-  manager:{name:'Gerente',initials:'GE',start:'overview',tabs:['overview','orders','tables','reservations','tabs','queue','catalog','team','reports','settings','review']},
-  waiter:{name:'Garçom',initials:'GA',start:'orders',tabs:['orders','tables','tabs','reservations','queue']},
-  host:{name:'Atendente',initials:'AT',start:'reservations',tabs:['reservations','tables','orders','queue']},
-  cook:{name:'Cozinheiro',initials:'CO',start:'orders',tabs:['orders','queue']}
-};
-const statusNames={new:'Recebido',preparing:'Em preparo',ready:'Pronto',delivered:'Entregue',cancelled:'Cancelado',open:'Aberta',ended:'Encerrada',confirmed:'Confirmada',arrived:'Em atendimento',expired:'Horário encerrado',finished:'Finalizada',available:'Livre',occupied:'Ocupada',reserved:'Reservada',archived:'Arquivada'};
-const money=value=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value/100);
-const day=(d=new Date())=> new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo'}).format(d);
-const clock=(d=new Date())=>new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',hour:'2-digit',minute:'2-digit'}).format(d);
-const now=()=>new Date().toISOString();
-const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
-const pad=n=>String(n).padStart(2,'0');
-const menuPalette=Object.freeze({accent:'#b12e20',background:'#fff6e9'});
-
-function makeRestaurant(id,name){
-  return {id,name,subtitle:'Cozinha da casa, do primeiro pedido ao café.',...menuPalette,logo:'',callFee:0,
-    screens:[{id:'kitchen-tv',name:'TV Cozinha'},{id:'bar-tv',name:'TV Bar'},{id:'hall-tv',name:'TV Salão'}],queueScreen:'hall-tv',
-    sectors:[],categories:[],products:[],tables:[],checks:[],orders:[],reservations:[],staff:[],calls:[],activity:[],nextOrder:109,nextCheck:2409,carts:{},historyAccess:{}};
-}
-function makeSeed(){
-  const r=makeRestaurant('brasa','Brasa & Mesa');
-  r.sectors=[{id:'kitchen',name:'Cozinha',screen:'kitchen-tv'},{id:'bar',name:'Bar',screen:'bar-tv'}];
-  r.categories=[{id:'starts',name:'Para começar',sector:'kitchen'},{id:'burgers',name:'Hambúrgueres',sector:'kitchen'},{id:'drinks',name:'Bebidas',sector:'bar'},{id:'sweets',name:'Sobremesas',sector:'kitchen'}];
-  r.products=[
-    {id:'fries',name:'Batata da casa',description:'Batatas douradas e maionese verde.',price:1890,category:'starts',image:photos.fries,active:true},
-    {id:'burger',name:'Brasa clássico',description:'Blend de 160 g, queijo, alface e molho da casa.',price:3490,category:'burgers',image:photos.burger,active:true},
-    {id:'smoky',name:'Smash defumado',description:'Smash duplo, cheddar e cebola caramelizada.',price:3690,category:'burgers',image:photos.sandwich,active:true},
-    {id:'lemon',name:'Limonada da casa',description:'Limão fresco, gelo e hortelã.',price:650,category:'drinks',image:photos.lemonade,active:true},
-    {id:'coffee',name:'Café coado',description:'Café preparado na hora.',price:690,category:'drinks',image:photos.coffee,active:true},
-    {id:'brownie',name:'Brownie de chocolate',description:'Brownie quente com sorvete de creme.',price:1890,category:'sweets',image:photos.dessert,active:true}
-  ];
-  r.tables=Array.from({length:8},(_,i)=>({id:'t'+(i+1),name:'Mesa '+pad(i+1),seats:i===5?6:i%3===2?2:4,archived:false}));
-  r.staff=[{id:'s1',name:'Marina Costa',login:'marina@brasa.example',role:'manager',sectors:['kitchen','bar'],active:true},{id:'s2',name:'Rafael Lima',login:'rafael@brasa.example',role:'waiter',sectors:['kitchen','bar'],active:true},{id:'s3',name:'Ana Martins',login:'ana@brasa.example',role:'host',sectors:[],active:true},{id:'s4',name:'Bruno Melo',login:'bruno@brasa.example',role:'cook',sectors:['kitchen'],active:true}];
-  r.checks=[{id:'c1',code:'2401',table:'t1',name:'Comanda da Mesa 01',staff:'s2',status:'open',opened:now()},{id:'c4',code:'2404',table:'t4',name:'Comanda da Mesa 04',staff:'s2',status:'open',opened:now()},{id:'c7',code:'2407',table:'t7',name:'Comanda da Mesa 07',staff:'s2',status:'open',opened:now()},{id:'c8',code:'2408',table:'t8',name:'Comanda da Mesa 08',staff:'s2',status:'ended',method:'Pix',paid:5140,opened:now(),closed:now()}];
-  const ticket=(id,check,product,quantity,status,sector,ago,note='')=>{
-    const p=r.products.find(item=>item.id===product);
-    return {id,number:Number(id.slice(1)),check,sector,status,created:new Date(Date.now()-ago*60000).toISOString(),items:[{product,name:p.name,price:p.price,quantity,note}],delivered:status==='delivered'?now():null};
-  };
-  r.orders=[ticket('p104','c4','burger',2,'new','kitchen',4,'Um deles sem cebola'),ticket('p105','c1','fries',1,'preparing','kitchen',8),ticket('p106','c7','lemon',2,'ready','bar',12),ticket('p107','c4','lemon',1,'delivered','bar',16),ticket('p108','c8','smoky',1,'delivered','kitchen',45),ticket('p103','c8','lemon',1,'delivered','bar',45),ticket('p102','c8','coffee',1,'delivered','bar',45)];
-  const previousDate=new Date(Date.now()-2*86400000).toISOString();
-  r.checks.push({id:'c0',code:'2399',table:'t2',name:'Comanda da Mesa 02',staff:'s2',status:'ended',method:'Cartão',paid:5670,opened:previousDate,closed:previousDate});
-  r.orders.push({...ticket('p101','c0','brownie',3,'delivered','kitchen',0),created:previousDate,delivered:previousDate});
+.overview-secondary { display: grid; grid-template-columns: minmax(0, 1fr) minmaxusDate});
   const tomorrow=new Date(Date.now()+86400000);
   r.reservations=[{id:'r1',table:'t3',name:'Camila Rocha',party:2,date:day(tomorrow),start:'19:00',end:'20:30',contact:'',note:'',status:'confirmed'},{id:'r2',table:'t6',name:'Pedro Alves',party:5,date:day(tomorrow),start:'20:00',end:'21:30',contact:'',note:'',status:'confirmed'}];
   r.calls=[{id:'a1',table:'t4',check:'c4',status:'open',created:new Date(Date.now()-2*60000).toISOString(),fee:0}];
   return {version:1,menuPaletteRevision:1,active:r.id,restaurants:[r]};
 }
-const storageKey='emenu-demo-restaurantes-v1';
+const storageKey='emenu-preview-eds-operacao-v4';
+const isEDS=window.EMENU_MODE==='config';
 function getState(){
   try{
     const value=JSON.parse(localStorage.getItem(storageKey));
-    if (value?.version!==1) return makeSeed();
-    if (!value.menuPaletteRevision) {
-      for (const restaurant of value.restaurants) {
-        if (restaurant.accent==='#a34b32' && restaurant.background==='#faf7f1') Object.assign(restaurant,menuPalette);
-      }
-      value.menuPaletteRevision=1;
-      writeState(value);
-    }
-    return value;
-  }catch{return makeSeed();}
-}
-function writeState(state){
-  try{localStorage.setItem(storageKey,JSON.stringify(state));return true;}
-  catch{return false;}
-}
-function orderValue(order){return order.items.reduce((total,line)=>total+line.price*line.quantity,0);}
-function checkTotals(r,id){
-  const orders=r.orders.filter(o=>o.check===id);
-  const delivered=orders.filter(o=>o.status==='delivered').reduce((sum,o)=>sum+orderValue(o),0);
-  const pending=orders.filter(o=>['new','preparing','ready'].includes(o.status)).reduce((sum,o)=>sum+orderValue(o),0);
-  const fees=r.calls.filter(c=>c.check===id&&c.status==='done').reduce((sum,c)=>sum+c.fee,0);
-  return {orders,delivered,pending,fees,total:delivered+fees};
-}
-function currentReservation(res){
-  if(!['confirmed','arrived'].includes(res.status))return res.status;
-  const current=day();
-  return res.date<current||res.date===current&&res.end<=clock()?(res.status==='arrived'?'finished':'expired'):res.status;
-}
-function tableStatus(r,t){
-  if(t.archived)return 'archived';
-  if(r.checks.some(c=>c.table===t.id&&c.status==='open'))return 'occupied';
-  return r.reservations.some(res=>res.table===t.id&&['confirmed','arrived'].includes(currentReservation(res)))?'reserved':'available';
-}
-
-
-'use strict';
-// Version 5-L, byte mode, mask zero. The payload is a short demo URL.
-function drawDemoQr(value,canvas){
-  const input=new TextEncoder().encode(value);
-  if(input.length>106)return false;
-  const bits=[];
-  function push(number,count){for(let i=count-1;i>=0;i--)bits.push(number>>i&1);}
-  push(4,4);push(input.length,8);input.forEach(n=>push(n,8));
-  push(0,Math.min(4,864-bits.length));
-  while(bits.length%8)bits.push(0);
-  const data=[];
-  for(let i=0;i<bits.length;i+=8)data.push(bits.slice(i,i+8).reduce((a,b)=>(a<<1)|b,0));
-  for(let n=0;data.length<108;n++)data.push(n%2?17:236);
-  const multiply=(a,b)=>{
-    let z=0;
-    for(let i=7;i>=0;i--){z=(z<<1)^((z>>>7)*285);z^=(b>>>i&1)*a;}
-    return z;
-  };
-  const divisor=new Uint8Array(26);
-  divisor[25]=1;
-  for(let i=0,root=1;i<26;i++,root=multiply(root,2)){
-    for(let j=0;j<26;j++)divisor[j]=multiply(divisor[j],root)^(divisor[j+1]||0);
-  }
-  const remainder=new Uint8Array(26);
-  for(const byte of data){
-    const factor=byte^remainder[0];
-    remainder.copyWithin(0,1);
-    remainder[25]=0;
-    for(let j=0;j<26;j++)remainder[j]^=multiply(divisor[j],factor);
-  }
-  const stream=[...data,...remainder];
-  const size=37;
-  const grid=Array.from({length:size},()=>Array(size).fill(null));
-  const mark=(x,y,v)=>{if(x>=0&&y>=0&&x<size&&y<size)grid[y][x]=!!v;};
-  for(let i=0;i<size;i++){mark(6,i,i%2===0);mark(i,6,i%2===0);}
-  for(const [x,y] of [[3,3],[33,3],[3,33]]){
-    for(let dy=-4;dy<=4;dy++)for(let dx=-4;dx<=4;dx++){
-      const d=Math.max(Math.abs(dx),Math.abs(dy));mark(x+dx,y+dy,d!==2&&d!==4);
-    }
-  }
-  for(let y=-2;y<=2;y++)for(let x=-2;x<=2;x++)mark(30+x,30+y,Math.max(Math.abs(x),Math.abs(y))!==1);
-  const format=i=>0x77c4>>i&1;
-  for(let i=0;i<=5;i++)mark(8,i,format(i));
-  mark(8,7,format(6));mark(8,8,format(7));mark(7,8,format(8));
-  for(let i=9;i<15;i++)mark(14-i,8,format(i));
-  for(let i=0;i<8;i++)mark(size-1-i,8,format(i));
-  for(let i=8;i<15;i++)mark(8,size-15+i,format(i));
-  mark(8,size-8,true);
-  let bit=0;
-  for(let right=size-1;right>=1;right-=2){
-    if(right===6)right=5;
-    for(let v=0;v<size;v++){
-      const y=((right+1)&2)===0?size-1-v:v;
-      for(let j=0;j<2;j++){
-        const x=right-j;
-        if(grid[y][x]!==null)continue;
-        grid[y][x]=!!((stream[bit>>3]>>(7-(bit&7))&1)^((x+y)%2===0));
-        bit++;
-      }
-    }
-  }
-  const scale=6;
-  canvas.width=canvas.height=(size+8)*scale;
-  const c=canvas.getContext('2d');
-  c.fillStyle='white';c.fillRect(0,0,canvas.width,canvas.height);
-  c.fillStyle='#13251b';
-  grid.forEach((row,y)=>row.forEach((dark,x)=>{if(dark)c.fillRect((x+4)*scale,(y+4)*scale,scale,scale);}));
-  return true;
-}
-
-
-'use strict';
-
-const app = document.querySelector('#app');
-const dialog = document.querySelector('#dialog');
-const announcement = document.querySelector('#announcement');
-const labels = {overview:'Visão geral', orders:'Pedidos', tables:'Mesas', reservations:'Reservas', tabs:'Comandas', queue:'Fila de pedidos', catalog:'Cardápio', team:'Equipe e setores', reports:'Relatórios', settings:'Estabelecimento', review:'Roteiro de teste'};
-const glyphs = {overview:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',orders:'M5 4h14v17l-3-2-4 2-4-2-3 2zM8 8h8M8 12h8',tables:'M3 7h18v4H3zM6 11v8m12-8v8M4 15h16',reservations:'M4 5h16v16H4zM8 3v4m8-4v4M4 10h16',tabs:'M5 4h14v16H5zM8 9h8m-8 4h8m-8 4h5',queue:'M3 4h18v13H3zM8 21h8m-4-4v4',catalog:'M5 3v8m3-8v8m3-8v8m-6-4h6m-3 4v10M17 3c-2 2-3 4-3 9h4m0-9v18',team:'M16 20v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M14 7a3 3 0 1 1-6 0 3 3 0 1 1 6 0zM17 5a3 3 0 0 1 0 6m4 9v-2a4 4 0 0 0-3-4',reports:'M4 4v16h16M8 16v-4m5 4V8m5 8v-6',settings:'M4 6h16M4 12h16M4 18h16M8 4v4m8 2v4m-6 2v4',review:'M9 5H5v16h14V5h-4M9 3h6v4H9zM8 12l2 2 5-4m-7 7h8',cart:'M3 4h2l2 11h11l3-8H6m3 12h.01M17 19h.01',bell:'M5 16h14l-2-3V9a5 5 0 0 0-10 0v4zm5 3a2 2 0 0 0 4 0',search:'M16 16l5 5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0z',more:'M5 12h.01M12 12h.01M19 12h.01',plus:'M12 5v14M5 12h14',minus:'M5 12h14',close:'m6 6 12 12M18 6 6 18',eye:'M2 12s3-6 10-6 10 6 10 6-3 6-10 6-10-6-10-6zm13 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',qr:'M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0v3h3m4-3v7h-7',up:'m5 14 7-7 7 7',down:'m5 10 7 7 7-7',check:'m4 12 5 5L20 6',link:'M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2m2 6a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2'};
-const icon = key => `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${glyphs[key] || glyphs.catalog}"/></svg>`;
-const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const byId = (items, id) => items.find(item => item.id === id);
-const statesInProgress = ['new','preparing','ready'];
-const state = getState();
-let role = roles[sessionStorage.getItem('emenu-role')] ? sessionStorage.getItem('emenu-role') : 'manager';
-let route;
-let toastTimer;
-let currentModal;
-let menuSearch = '';
-let menuCategory = '';
-let orderView = 'active';
-let sectorFilter = '';
-let catalogView = 'products';
-let teamView = 'staff';
-let reservationView = 'active';
-let queueView = 'panel';
-let queueSector = '';
-let reportView = 'day';
-let reportStart = day();
-let reportEnd = day();
-let clientCode = '';
-
-function routeFromHash() {
-  const [path, query] = location.hash.slice(1).split('?');
-  const params = new URLSearchParams(query);
-  if (path === 'cardapio') return {page:'client', id:params.get('r'), check:params.get('c')};
-  if (path === 'tela') return {page:'display', id:params.get('r'), screen:params.get('s')};
-  if (path === 'comanda') return {page:'tabs', detail:params.get('id')};
-  return {page:Object.keys(labels).find(key => key === path) || roles[role].start};
-}
-
-function restaurant() {
-  return byId(state.restaurants, route?.id || state.active) || state.restaurants[0];
-}
-
-const isManager = () => role === 'manager';
-const managesChecks = () => role === 'manager' || role === 'waiter';
-const canReserve = () => role !== 'cook';
-const screenName = (r, id) => byId(r.screens,id)?.name || 'Tela sem configuração';
-const tableName = (r, id) => byId(r.tables,id)?.name || 'Mesa removida';
-const sectorName = (r, id) => byId(r.sectors,id)?.name || 'Sem setor';
-const dateLabel = value => value ? value.split('-').reverse().join('/') : '';
-const timeLabel = value => value ? clock(new Date(value)) : '';
-const totalLines = lines => lines.reduce((total,item) => total + item.price * item.quantity, 0);
-const allowedColor = (value, fallback) => /^#[0-9a-f]{6}$/i.test(value || '') ? value : fallback;
-
-function safeImage(value) {
-  if (/^data:image\/(?:png|jpeg|webp|gif);base64,[a-z0-9+/=]+$/i.test(value || '')) return value;
-  if (!value) return '';
-  try { const url = new URL(value); return url.protocol === 'https:' ? url.href : ''; }
-  catch { return ''; }
-}
-
-function btn(label, action, options = {}) {
-  const {className='', id, value, symbol, disabled=false, hide=false} = options;
-  return `<button type="button" class="button ${className}" data-action="${action}"${id !== undefined ? ` data-id="${esc(id)}"` : ''}${value !== undefined ? ` data-value="${esc(value)}"` : ''}${disabled ? ' disabled' : ''}${hide ? ` aria-label="${esc(label)}" title="${esc(label)}"` : ''}>${symbol ? icon(symbol) : ''}${hide ? '' : esc(label)}</button>`;
-}
-
-function link(label, href, symbol, className = '') {
-  return `<a class="button ${className}" href="${esc(href)}">${symbol ? icon(symbol) : ''}${esc(label)}</a>`;
-}
-
-const tag = (status, label=statusNames[status] || status) => `<span class="tag ${esc(status)}"><span class="dot"></span>${esc(label)}</span>`;
-const empty = label => `<div class="empty">${esc(label)}</div>`;
-const panel = (title, body, description='') => `<section class="panel"><header class="panel-head"><h2>${esc(title)}</h2>${description ? `<p class="small">${esc(description)}</p>` : ''}</header>${body}</section>`;
-const field = (label, body, extra='') => `<label class="field ${extra}"><span>${esc(label)}</span>${body}</label>`;
-const input = (name, value='', attrs='') => `<input name="${name}" value="${esc(value)}" ${attrs}>`;
-const textarea = (name, value='') => `<textarea name="${name}" maxlength="240">${esc(value)}</textarea>`;
-const options = (items, selected) => items.map(([id,name]) => `<option value="${esc(id)}"${id === selected ? ' selected' : ''}>${esc(name)}</option>`).join('');
-const select = (name, rows, value='', attrs='') => `<select name="${name}" ${attrs}>${options(rows,value)}</select>`;
-const choiceRows = items => items.map(item => [item.id,item.name]);
-const placeholderOption = (label, items) => [['',label],...choiceRows(items)];
-const categoryOf = (r,p) => byId(r.categories,p.category);
-const clientHref = (r, code) => `#cardapio?r=${encodeURIComponent(r.id)}${code ? `&c=${encodeURIComponent(code)}` : ''}`;
-const displayHref = (r, id) => `#tela?r=${encodeURIComponent(r.id)}&s=${encodeURIComponent(id || '')}`;
+    if (value?.version!==1) return makeSeed((r.id)}&s=${encodeURIComponent(id || '')}`;
 
 function pageHead(title, description, actions='') {
   return `<header class="spread align-start pagehead"><div><h1>${esc(title)}</h1><p class="subtle">${esc(description)}</p></div><div class="header-actions">${actions}</div></header>`;
@@ -485,196 +178,14 @@ function notify(message) {
   clearTimeout(toastTimer);
   announcement.textContent = message;
   announcement.classList.add('show');
-  toastTimer = setTimeout(() => announcement.classList.remove('show'), 3600);
-}
-
-function persist(message) {
-  const saved = writeState(state);
-  render();
-  if (message) notify(saved ? message : `${message} Alterações nesta sessão apenas.`);
-}
-
-function openModal(title, body, footer = '', onSubmit) {
-  currentModal = {onSubmit};
-  dialog.innerHTML = `<header class="modal-head spread"><h2 id="dialog-title">${esc(title)}</h2>${btn('Fechar','dismiss',{symbol:'close',hide:true,className:'quiet icon-button'})}</header>${onSubmit ? '<form class="modal-body">' : '<div class="modal-body">'}${body}<p id="modal-error" class="error" role="alert" hidden></p>${footer ? `<footer class="modal-foot">${footer}</footer>` : ''}${onSubmit ? '</form>' : '</div>'}`;
-  if (!dialog.open) dialog.showModal();
-  dialog.querySelector('form')?.addEventListener('submit', event => {
-    event.preventDefault();
-    modalError('');
-    currentModal?.onSubmit(new FormData(event.currentTarget), event.currentTarget);
-  });
-}
-
-function modalError(message) {
-  const error = dialog.querySelector('#modal-error');
-  error.textContent = message;
-  error.hidden = !message;
-}
-
-const submit = (label, style='primary') => `<button class="button ${style}" type="submit">${esc(label)}</button>`;
-const cancel = () => btn('Cancelar','dismiss');
-
-function confirmAction(title, text, label, callback, style='danger') {
-  openModal(title, `<p class="subtle">${esc(text)}</p>`, cancel()+submit(label,style), callback);
-}
-
-function complete(message) {
-  dialog.close();
-  persist(message);
-}
-
-function showForm(title, body, callback, label='Salvar') {
-  openModal(title, `<div class="form-grid">${body}</div>`, cancel()+submit(label), callback);
-}
-
-function navLink(key, page) {
-  const active = page === key;
-  return `<a class="navlink${active ? ' active' : ''}" href="#${key}"${active ? ' aria-current="page"' : ''}>${icon(key)}${esc(labels[key])}</a>`;
-}
-
-function shell(r, page, inner) {
-  const brand = `<span class="mark">${r.logo ? photo(r.logo) : icon('catalog')}</span>`;
-  const clientUrl = clientHref(r,r.checks.find(c=>c.status==='open')?.code);
-  const navigation = roles[role].tabs;
-  return `<div class="app-layout"><header class="app-header"><div class="app-header-inner"><a class="app-brand" href="#${roles[role].start}">${brand}<span class="wordmark">eMenu</span></a><span class="app-restaurant">${esc(r.name)}</span><div class="app-header-actions"><span class="demo">Demonstração</span><label class="role"><span>Perfil</span><span class="avatar">${roles[role].initials}</span>${select('role',Object.entries(roles).map(([id,entry])=>[id,entry.name]),role,'aria-label="Perfil da demonstração"')}</label><a class="button client-shortcut" href="${clientUrl}">${icon('eye')}Vista do cliente</a></div></div><nav class="app-nav" aria-label="Navegação principal">${navigation.map(key=>navLink(key,page)).join('')}</nav></header><main class="work" id="conteudo" tabindex="-1">${inner}</main></div>`;
-}
-
-function navigate(href) {
-  if (location.hash === href) render();
-  else location.hash = href;
-}
-
-function render() {
-  route = routeFromHash();
-  const r = restaurant();
-  dialog.classList.toggle('client-theme',route.page==='client');
-  if (route.page === 'client') {
-    dialog.style.setProperty('--client-accent',allowedColor(r.accent,menuPalette.accent));
-    app.innerHTML = renderClient(r);
-    return;
-  }
-  if (route.page === 'display') { app.innerHTML = renderDisplay(r); return; }
-  const page = roles[role].tabs.includes(route.page) ? route.page : roles[role].start;
-  const renderers = {overview:renderOverview, orders:renderOrders, tables:renderTables, reservations:renderReservations, tabs:renderChecks, queue:renderQueue, catalog:renderCatalog, team:renderTeam, reports:renderReports, settings:renderSettings, review:renderReview};
-  app.innerHTML = shell(r,page,renderers[page](r));
-  if (page === 'catalog') bindCatalogPlaylists(r);
-}
-
-function ticket(r, order, interactive) {
-  const check = byId(r.checks,order.check);
-  const next = {new:['preparing','Iniciar preparo'],preparing:['ready','Marcar pronto'],ready:['delivered','Confirmar entrega']}[order.status];
-  const canAdvance = interactive && next && ((role === 'cook' && order.status !== 'ready') || (role === 'waiter' && order.status === 'ready') || isManager());
-  return `<article class="ticket"><div class="spread"><h3>${esc(tableName(r,check?.table))}</h3><small>#${order.number}</small></div><ul>${order.items.map(item=>`<li><strong>${item.quantity}×</strong> ${esc(item.name)}${item.note ? `<br><small>${esc(item.note)}</small>` : ''}</li>`).join('')}</ul><div class="meta spread"><span>${esc(sectorName(r,order.sector))}</span><span>${timeLabel(order.created)}</span></div>${canAdvance ? btn(next[1],'advance',{id:order.id,value:next[0],className:'tiny'}) : ''}${interactive && isManager() && statesInProgress.includes(order.status) ? btn('Cancelar pedido','cancel-order',{id:order.id,className:'tiny danger quiet'}) : ''}</article>`;
-}
-
-function board(r, orders, interactive = true, compact = false) {
-  const columns = [['new','Recebidos'],['preparing','Em preparo'],['ready','Prontos']];
-  return `<div class="board${compact ? ' compact' : ''}">${columns.map(([status,label])=>{
-    const tickets = orders.filter(order=>order.status === status);
-    return `<section class="column"><div class="column-head"><span class="dot"></span>${label}<span class="amount">${tickets.length}</span></div>${tickets.map(order=>ticket(r,order,interactive)).join('') || '<p class="empty-lane">Sem pedidos</p>'}</section>`;
-  }).join('')}</div>`;
-}
-
-function metric(label, value, description, symbol) {
-  return `<article class="panel metric"><div class="spread"><div class="grow">${esc(label)}<strong>${esc(value)}</strong></div><span class="ico">${icon(symbol)}</span></div><small>${esc(description)}</small></article>`;
-}
-
-function renderOverview(r) {
-  const tables = r.tables.filter(t=>!t.archived);
-  const active = r.orders.filter(o=>statesInProgress.includes(o.status));
-  const revenue = r.checks.filter(c=>c.status==='ended' && c.closed && day(new Date(c.closed))===day()).reduce((sum,c)=>sum+c.paid,0);
-  const todayReservations = r.reservations.filter(res=>res.date===day() && ['confirmed','arrived'].includes(currentReservation(res))).length;
-  const sample = r.checks.find(check=>check.status==='open');
-  const tableCards = tables.slice(0,9).map(t=>`<button class="table-mini ${tableStatus(r,t)}" data-action="table-detail" data-id="${esc(t.id)}">${icon('tables')}<strong>${esc(t.name)}</strong></button>`).join('');
-  const upcoming = r.reservations.filter(res=>['confirmed','arrived'].includes(currentReservation(res))).sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start)).slice(0,3);
-  return pageHead('Visão geral','Veja os pedidos em andamento e acompanhe as mesas do salão.',link('Abrir cardápio',clientHref(r,sample?.code),'eye'))+
-    `<section class="hero"><div><div class="eyebrow">Visão da operação</div><h2>${esc(r.name)}</h2><p>${esc(r.subtitle)}</p></div>${link('Acompanhar pedidos','#orders','orders','light')}</section><section class="metrics" aria-label="Indicadores">${metric('Mesas ocupadas',`${tables.filter(t=>tableStatus(r,t)==='occupied').length} / ${tables.length}`,'Mesas ativas no salão','tables')}${metric('Pedidos em andamento',active.length,'Recebidos, em preparo ou prontos','orders')}${metric('Reservas de hoje',todayReservations,'Reservas ativas','reservations')}${metric('Recebido hoje',money(revenue),'Comandas pagas','reports')}</section><div class="overview-grid">${panel('Pedidos em andamento',board(r,active,false,true),'Acompanhe os setores de preparo.')}<div class="overview-secondary">${panel('Mapa do salão',`<div class="panel-body"><div class="table-preview">${tableCards || empty('Cadastre uma mesa.')}</div><div class="legend"><span><i class="dot"></i>Livre</span><span><i class="dot"></i>Ocupada</span><span><i class="dot"></i>Reservada</span></div></div>`)}${panel('Próximas reservas',upcoming.map(res=>`<div class="list-row"><div><h3>${esc(res.name)}</h3><p class="small">${esc(tableName(r,res.table))} · ${dateLabel(res.date)} às ${esc(res.start)}</p></div>${tag(currentReservation(res))}</div>`).join('') || `<div class="panel-body">${empty('Sem reservas ativas.')}</div>`)}</div></div>`;
-}
-
-function renderOrders(r) {
-  const assigned = role === 'cook' ? (r.staff.find(s=>s.role==='cook' && s.active)?.sectors || []) : [];
-  const visibleSectors = role === 'cook' && assigned.length ? r.sectors.filter(s=>assigned.includes(s.id)) : r.sectors;
-  const validFilter = visibleSectors.some(s=>s.id===sectorFilter) ? sectorFilter : '';
-  const orders = r.orders.filter(o=>(role!=='cook' || !assigned.length || assigned.includes(o.sector)) && (!validFilter || o.sector===validFilter));
-  const calls = r.calls.filter(c=>c.status==='open');
-  const callList = managesChecks() && calls.length ? panel('Chamados de garçom',calls.map(call=>`<div class="list-row"><div class="list-title"><span class="ico">${icon('bell')}</span><div><h3>${esc(tableName(r,call.table))}</h3><p class="small">Chamado às ${timeLabel(call.created)}${call.fee ? ` · ${money(call.fee)} após atendimento` : ''}</p></div></div>${btn('Concluir atendimento','handle-call',{id:call.id,className:'tiny'})}</div>`).join('')) : '';
-  const history = orders.filter(o=>o.status===orderView).sort((a,b)=>b.created.localeCompare(a.created));
-  return pageHead('Pedidos','Acompanhe o preparo, a entrega e os chamados do salão.')+`<div class="spread toolbar"><div>${tabs([['active','Em andamento'],['delivered','Entregues'],['cancelled','Cancelados']],orderView,'order-view')}</div><label>Setor ${select('sector-filter',placeholderOption('Todos os setores',visibleSectors),validFilter)}</label></div><div class="stack">${callList}${orderView==='active' ? `<section class="panel">${board(r,orders)}</section>` : history.length ? `<div class="tiles">${history.map(o=>ticket(r,o,true)).join('')}</div>` : empty('Nenhum pedido neste filtro.')}</div>`;
+  toastTimer = setTlass="tiles">${history.map(o=>ticket(r,o,true)).join('')}</div>` : empty('Nenhum pedido neste filtro.')}</div>`;
 }
 
 function renderTables(r) {
-  return pageHead('Mesas','Consulte a ocupação e acesse as comandas por mesa.',isManager() ? btn('Nova mesa','table-form',{symbol:'plus',className:'primary'}) : '')+
+  return pageHead('Mesas','Consulte a ocupação e acesse as comandas por mesa.',isEDS ? btn('Nova mesa','table-form',{symbol:'plus',className:'primary'}) : '')+
   `<div class="tiles">${r.tables.map(t=>{
     const status = tableStatus(r,t);
-    return `<article class="panel tile"><div class="spread"><h2>${esc(t.name)}</h2>${tag(status)}</div><p class="small">${t.seats} lugares</p><div class="tile-actions">${btn('Ver mesa','table-detail',{id:t.id,symbol:'eye',className:'tiny'})}${isManager() ? btn('Editar mesa','table-form',{id:t.id,symbol:'more',hide:true,className:'tiny'}) : ''}</div></article>`;
-  }).join('') || empty('Nenhuma mesa cadastrada.')}</div>`;
-}
-
-function renderReservations(r) {
-  const active = res=>['confirmed','arrived'].includes(currentReservation(res));
-  const rows = r.reservations.filter(res=>reservationView==='active' ? active(res) : !active(res)).sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
-  return pageHead('Reservas','Organize os horários, confirme chegadas e consulte o histórico.',btn('Agendar reserva','reservation-form',{symbol:'plus',className:'primary'}))+tabs([['active','Ativas'],['history','Histórico']],reservationView,'reservation-view')+
-  panel(reservationView==='active' ? 'Agenda de reservas' : 'Histórico de reservas',rows.length ? rows.map(res=>`<article class="list-row"><div class="list-title"><span class="ico">${icon('reservations')}</span><div><h3>${esc(res.name)}</h3><p class="small">${esc(tableName(r,res.table))} · ${res.party} ${res.party===1?'pessoa':'pessoas'} · ${dateLabel(res.date)} · ${esc(res.start)}–${esc(res.end)}</p></div></div><div class="row">${tag(currentReservation(res))}${btn('Ver reserva','reservation-detail',{id:res.id,className:'tiny'})}</div></article>`).join('') : `<div class="panel-body">${empty('Nenhuma reserva neste filtro.')}</div>`);
-}
-
-function renderChecks(r) {
-  const check = byId(r.checks,route.detail);
-  if (check) return renderCheckDetail(r,check);
-  return pageHead('Comandas','Acompanhe os pedidos entregues e finalize o pagamento.',btn('Abrir comanda','check-form',{symbol:'plus',className:'primary'}))+
-  panel('Comandas do salão',r.checks.length ? [...r.checks].sort((a,b)=>Number(a.status!=='open')-Number(b.status!=='open')).map(c=>`<article class="list-row"><div class="list-title"><span class="ico">${icon('tabs')}</span><div><h3>${esc(c.name)}</h3><p class="small">${esc(tableName(r,c.table))} · Código ${esc(c.code)}</p></div></div><div class="row">${tag(c.status)}<strong>${money(c.status==='ended'?c.paid:checkTotals(r,c.id).total)}</strong>${link('Ver comanda',`#comanda?id=${encodeURIComponent(c.id)}`,'eye','tiny')}</div></article>`).join('') : `<div class="panel-body">${empty('Nenhuma comanda cadastrada.')}</div>`);
-}
-
-function renderCheckDetail(r,c) {
-  const assignedStaff = byId(r.staff,c.staff);
-  const assignedName = assignedStaff?.name || (c.staff ? 'Funcionário indisponível' : 'Sem garçom atribuído');
-  const responsible = `<section class="panel panel-body row check-assignee" aria-label="Garçom responsável"><span class="check-assignee-icon">${icon('team')}</span><div><p class="small">Garçom responsável</p><h2>${esc(assignedName)}</h2>${assignedStaff?.active===false?'<p class="small">Cadastro do funcionário inativo</p>':''}</div></section>`;
-  const totals = checkTotals(r,c.id);
-  const pending = totals.orders.some(o=>statesInProgress.includes(o.status)) || r.calls.some(call=>call.check===c.id && call.status==='open');
-  const orderRows = totals.orders.map(o=>`<div class="list-row"><div><h3>Pedido #${o.number}</h3><p class="small">${o.items.map(i=>`${i.quantity}× ${esc(i.name)}`).join(' · ')}</p></div><div class="row">${tag(o.status)}<strong>${money(orderValue(o))}</strong></div></div>`).join('');
-  const summary = `<div class="summary"><div class="spread"><span>Produtos entregues</span><strong>${money(totals.delivered)}</strong></div><div class="spread"><span>Pedidos em andamento</span><strong>${money(totals.pending)}</strong></div><div class="spread"><span>Chamados atendidos</span><strong>${money(totals.fees)}</strong></div><div class="spread total"><span>${c.status==='ended'?'Total pago':'Total a pagar'}</span><strong>${money(c.status==='ended'?c.paid:totals.total)}</strong></div></div>${c.status==='open' ? `<p class="small">${pending?'Conclua ou cancele os pedidos e atenda os chamados antes de fechar a comanda.':'O pagamento registra o valor e encerra esta comanda.'}</p>${btn('Realizar pagamento','pay',{id:c.id,symbol:'check',className:'primary',disabled:pending})}` : `<p class="small">${esc(c.method || 'Encerrada')} · ${dateLabel(day(new Date(c.closed)))} às ${timeLabel(c.closed)}</p>`}`;
-  return pageHead(c.name,`${tableName(r,c.table)} · Código ${c.code}`,link('Voltar a comandas','#tabs')+(c.status==='open'?btn('QR Code','qr',{id:c.id,symbol:'qr'}):''))+responsible+`<div class="detail-grid">${panel('Pedidos da comanda',orderRows || `<div class="panel-body">${empty('Ainda não há pedidos nesta comanda.')}</div>`)}${panel('Pagamento',`<div class="panel-body stack">${tag(c.status)}${summary}</div>`)}</div>`;
-}
-
-function queueRows(r,screen) {
-  const sectorIds = r.sectors.filter(s=>s.screen===screen).map(s=>s.id);
-  return r.orders.filter(o=>statesInProgress.includes(o.status) && (screen===r.queueScreen || sectorIds.includes(o.sector)))
-    .sort((first,second)=>first.created.localeCompare(second.created))
-    .map(o=>({number:o.number,table:tableName(r,byId(r.checks,o.check)?.table),sector:sectorName(r,o.sector),sectorId:o.sector,status:o.status,created:o.created}));
-}
-
-const queueStages = [
-  ['new','Recebidos','Nenhum pedido aguardando preparo.'],
-  ['preparing','Em preparo','Nenhum pedido em preparo.'],
-  ['ready','Prontos para entrega','Nenhum pedido pronto para entrega.']
-];
-
-function queueCards(rows) {
-  return `<div class="queue-board">${queueStages.map(([status,label,emptyLabel])=>{
-    const inStage=rows.filter(row=>row.status===status);
-    const cards=inStage.map(row=>`<li><div class="queue-ticket-id"><span>Pedido #${row.number}</span><strong>${esc(row.table)}</strong></div><div class="queue-ticket-meta"><span>${esc(row.sector)}</span><time datetime="${esc(row.created)}">${timeLabel(row.created)}</time></div></li>`).join('');
-    return `<section class="queue-lane ${status}"><header><h3>${label}</h3><span class="queue-count" aria-label="${inStage.length} ${inStage.length===1?'pedido':'pedidos'}">${inStage.length}</span></header>${cards?`<ul>${cards}</ul>`:`<p class="queue-empty">${emptyLabel}</p>`}</section>`;
-  }).join('')}</div>`;
-}
-
-function queueList(rows) {
-  if (!rows.length) return `<div class="panel-body">${empty('Nenhum pedido ativo neste setor.')}</div>`;
-  const priority=['ready','new','preparing'];
-  const ordered=[...rows].sort((first,second)=>priority.indexOf(first.status)-priority.indexOf(second.status));
-  const entries=ordered.map(row=>`<li class="queue-list-row"><div><strong>${esc(row.table)}</strong><span class="small">Pedido #${row.number}</span></div><div><span class="queue-mobile-label">Setor</span>${esc(row.sector)}</div><div><span class="queue-mobile-label">Recebido às</span><time datetime="${esc(row.created)}">${timeLabel(row.created)}</time></div><div>${tag(row.status,row.status==='ready'?'Pronto para entrega':statusNames[row.status])}</div></li>`).join('');
-  return `<div class="queue-list-head" aria-hidden="true"><span>Mesa e pedido</span><span>Setor</span><span>Recebido às</span><span>Status</span></div><ul class="queue-list">${entries}</ul>`;
-}
-
-function screenLink(r,id,label) {
-  return `<a class="button" href="${esc(displayHref(r,id))}" target="_blank" rel="noopener">${icon('queue')}${esc(label)}<span class="sr-only"> (nova aba)</span></a>`;
-}
-
-function queueScreens(r) {
-  return `<div class="tiles queue-screens">${r.screens.map(screen=>{
-    const isHall=screen.id===r.queueScreen;
-    const sectors=r.sectors.filter(sector=>sector.screen===screen.id);
-    const count=queueRows(r,screen.id).length;
-    const scope=isHall?'Todos os setores':sectors.map(sector=>sector.name).join(', ') || 'Nenhum setor vinculado';
-    return `<article class="panel tile"><div class="spread"><span class="queue-screen-icon">${icon('queue')}</span>${isHall?'<span class="tag ready">Fila geral</span>':''}</div><h2>${esc(screen.name)}</h2><p class="small">${esc(scope)}</p><div class="spread"><span class="small">${count} ${count===1?'pedido ativo':'pedidos ativos'}</span>${screenLink(r,screen.id,'Abrir tela')}</div></article>`;
+    return `<article class="panel tile"><div class="spread"><h2>${esc(t.name)}</h2>${tag(status)}</div><p class="small">${t.seats} lugares</p><div class="tile-actions">${btn('Ver mesa','table-detail',{id:t.id,symbol:'eye',className:'tiny'})}${isEDS ? btn('Editar mesa','table-form',{id:t.id,symbol:'more',hide:true,className:'tiny'}) : ''}</div></article>`;creen.id,'Abrir tela')}</div></article>`;
   }).join('') || empty('Nenhuma tela cadastrada.')}</div>`;
 }
 
@@ -685,107 +196,7 @@ function renderQueue(r) {
   const controls=tabs([['panel','Painel da fila'],['list','Lista de pedidos'],['screens','Telas por setor']],queueView,'queue-view');
   if (queueView==='screens') return head+controls+queueScreens(r);
   return head+`<div class="spread queue-toolbar">${controls}<label class="row">Setor ${select('queue-sector',placeholderOption('Todos os setores',r.sectors),selectedSector?.id || '')}</label></div>`+
-    panel(queueView==='panel'?'Pedidos em andamento':'Pedidos ativos',queueView==='panel'?queueCards(rows):queueList(rows),`${rows.length} ${rows.length===1?'pedido ativo':'pedidos ativos'}${selectedSector?' · '+selectedSector.name:''}`);
-}
-
-function renderDisplay(r) {
-  const screen = byId(r.screens,route.screen) || byId(r.screens,r.queueScreen);
-  return `<div class="queue-display"><header class="topbar"><div class="row"><span class="mark">${icon('queue')}</span><strong class="title-break">${esc(r.name)}</strong><span class="demo">Demonstração</span></div><div class="row">${btn('Tela cheia','fullscreen')}${link('Voltar à fila','#queue')}</div></header><main class="work" id="conteudo" tabindex="-1">${pageHead(screen?.name || 'Painel de pedidos','Acompanhe o andamento dos pedidos desta tela.')}${queueCards(queueRows(r,screen?.id))}</main></div>`;
-}
-
-const normalize = value => value.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLocaleLowerCase('pt-BR');
-const openCheck = (r,code) => r.checks.find(c=>c.code===code && c.status==='open');
-const cartFor = (r,code) => r.carts[code || '_guest'] || [];
-
-function renderClient(r) {
-  const code = route.check || '';
-  const check = openCheck(r,code);
-  const cart = cartFor(r,code);
-  const count = cart.reduce((sum,item)=>sum+item.quantity,0);
-  const hero = safeImage(r.products.find(p=>p.active && p.image)?.image || photos.burger);
-  const header = `<div class="clientbar"><div class="clientbar-inner spread"><a href="${clientHref(r,code)}" class="clientbrand"><span class="mark">${r.logo?photo(r.logo):icon('catalog')}</span><span class="title-break">${esc(r.name)}</span></a><div class="row">${btn('Comanda','client-check',{symbol:'tabs'})}<button type="button" class="button primary" data-action="cart" aria-label="Carrinho, ${count} ${count===1?'item':'itens'}">${icon('cart')}<span>Carrinho</span><span aria-hidden="true">${count}</span></button></div></div></div>`;
-  const categories = r.categories.filter(cat=>r.products.some(p=>p.active && p.category===cat.id));
-  const activeCategory = categories.some(c=>c.id===menuCategory) ? menuCategory : '';
-  const categoriesHtml = categories.filter(cat=>!activeCategory || cat.id===activeCategory).map(cat=>{
-    const matching = r.products.filter(p=>p.active && p.category===cat.id && normalize(`${p.name} ${p.description} ${cat.name}`).includes(normalize(menuSearch.trim())));
-    return matching.length ? `<section class="category-group"><h2>${esc(cat.name)}</h2><div class="menu-grid">${matching.map(p=>`<button type="button" class="food-card" data-action="product" data-id="${esc(p.id)}"><span><h3>${esc(p.name)}</h3><p>${esc(p.description)}</p><strong>${money(p.price)}</strong></span>${photo(p.image)}</button>`).join('')}</div></section>` : '';
-  }).join('');
-  const callLabel = r.callFee ? `Chamar garçom · ${money(r.callFee)}` : 'Chamar garçom';
-  const note = check ? `${tableName(r,check.table)} · Comanda ${check.code}` : code ? `Comanda ${code} indisponível` : 'Cardápio digital';
-  return `<div class="client" style="--client-accent:${allowedColor(r.accent,menuPalette.accent)};--client-bg:${allowedColor(r.background,menuPalette.background)}">${header}<main id="conteudo" class="clientwrap" tabindex="-1"><section class="clienthero" style="--hero-image:url('${esc(hero.replaceAll("'","%27"))}')"><div><div class="eyebrow">${esc(note)}</div><h1>${esc(r.name)}</h1><p>${esc(r.subtitle)}</p></div></section><div class="client-tools"><label class="search">${icon('search')}<input name="menu-search" type="search" aria-label="Buscar no cardápio" placeholder="Buscar no cardápio" value="${esc(menuSearch)}"></label>${btn(callLabel,'call',{symbol:'bell'})}</div>${tabs([['','Tudo'],...choiceRows(categories)],activeCategory,'menu-category')}<div id="menu-results">${categoriesHtml || empty(menuSearch?'Nenhum produto encontrado.':'O cardápio ainda está sendo preparado.')}</div><footer class="clientfooter"><span>Cardápio de demonstração · Dados fictícios</span><a href="#${roles[role].start}">Voltar à operação do eMenu</a></footer></main></div>`;
-}
-
-function quantityControls(qty, action, id) {
-  return `<div class="qty">${btn('Diminuir quantidade',action,{id,value:-1,symbol:'minus',hide:true,className:'icon-button'})}<span class="num" aria-live="polite">${qty}</span>${btn('Aumentar quantidade',action,{id,value:1,symbol:'plus',hide:true,className:'icon-button',disabled:qty>=99})}</div>`;
-}
-
-function showProduct(r,id) {
-  const p = byId(r.products,id);
-  if (!p?.active) return;
-  let quantity = 1;
-  openModal(p.name,`${photo(p.image,'product-photo','eager')}<p class="subtle">${esc(p.description)}</p><div class="spread"><strong>${money(p.price)}</strong>${quantityControls(quantity,'product-qty')}</div>${field('Observação',textarea('note'))}<div class="spread"><small>Subtotal</small><strong data-product-total>${money(p.price)}</strong></div>`,btn('Ver carrinho','cart',{symbol:'cart'})+submit('Adicionar ao carrinho'),data=>{
-    const key = route.check || '_guest';
-    const cart = cartFor(r,route.check);
-    const note = String(data.get('note')||'').trim();
-    const existing = cart.find(line=>line.product===p.id && line.note===note);
-    if (existing && existing.quantity+quantity>99) return modalError('O limite é de 99 unidades por item.');
-    if (existing) existing.quantity+=quantity;
-    else cart.push({id:uid(),product:p.id,name:p.name,price:p.price,quantity,note});
-    r.carts[key]=cart;
-    complete(`${p.name} adicionado ao carrinho.`);
-  });
-  currentModal.adjust = delta=>{
-    quantity = Math.max(1,Math.min(99,quantity+delta));
-    dialog.querySelector('.num').textContent = quantity;
-    dialog.querySelector('[data-product-total]').textContent = money(p.price*quantity);
-    dialog.querySelector('[data-action="product-qty"][data-value="1"]').disabled = quantity>=99;
-    dialog.querySelector('[data-action="product-qty"][data-value="-1"]').disabled = quantity<=1;
-  };
-  dialog.querySelector('[data-action="product-qty"][data-value="-1"]').disabled = true;
-}
-
-function showCart(r) {
-  const cart = cartFor(r,route.check);
-  const check = openCheck(r,route.check);
-  const cartRows = cart.map(line=>`<article class="cartrow"><div class="grow"><strong>${esc(line.name)}</strong><br><small>${money(line.price)} por unidade${line.note?` · ${esc(line.note)}`:''}</small></div>${quantityControls(line.quantity,'cart-qty',line.id)}<strong class="nowrap">${money(line.price*line.quantity)}</strong></article>`).join('');
-  const checkLink = check ? `<p class="subtle">${esc(tableName(r,check.table))} · Comanda ${esc(check.code)}</p>` : `<div class="helpbox">${route.check?'Esta comanda está encerrada ou indisponível.':'Vincule uma comanda aberta para enviar o pedido.'}</div>`;
-  openModal('Carrinho',`${checkLink}${cart.length?`<div class="cartrows">${cartRows}</div><div class="summary"><div class="spread total"><span>Total do carrinho</span><strong>${money(totalLines(cart))}</strong></div></div>`:empty('Seu carrinho está vazio.')}`,btn('Continuar escolhendo','dismiss')+(check ? btn('Enviar pedido','send-order',{className:'primary',disabled:!cart.length}) : btn('Informar comanda','client-check',{className:'primary'})));
-}
-
-function changeCart(r,id,delta) {
-  const cart = cartFor(r,route.check);
-  const line = byId(cart,id);
-  if (!line) return;
-  if (line.quantity===1 && delta<0) {
-    openModal('Remover item',`<p class="subtle">Deseja retirar ${esc(line.name)} do carrinho?</p>`,btn('Manter item','cart')+submit('Remover','danger'),()=>{
-      r.carts[route.check || '_guest']=cart.filter(item=>item.id!==id);
-      persist('Item removido.');
-      showCart(r);
-    });
-    return;
-  }
-  line.quantity=Math.min(99,Math.max(1,line.quantity+delta));
-  persist();
-  showCart(r);
-  const controls = [...dialog.querySelectorAll('[data-action="cart-qty"]')];
-  (controls.find(b=>b.dataset.id===id && Number(b.dataset.value)===delta && !b.disabled) || controls.find(b=>b.dataset.id===id && !b.disabled))?.focus();
-}
-
-function showClientCheck(r) {
-  const c = r.checks.find(item=>item.code===route.check) || r.checks.find(item=>item.code===clientCode);
-  const authorized = c && (c.status==='open' || r.historyAccess[c.code]);
-  const totals = authorized ? checkTotals(r,c.id) : null;
-  const summary = totals ? `<div class="summary"><div class="spread"><strong>${esc(tableName(r,c.table))} · ${esc(c.code)}</strong>${tag(c.status)}</div>${totals.orders.map(o=>`<div class="spread"><span>Pedido #${o.number}</span>${tag(o.status)}</div>`).join('')}<div class="spread total"><span>${c.status==='ended'?'Total pago':'Total confirmado'}</span><strong>${money(c.status==='ended'?c.paid:totals.total)}</strong></div></div>` : '';
-  openModal('Minha comanda',`${summary}${field('Código da comanda',input('code',route.check || '', 'required inputmode="numeric" maxlength="8" autocomplete="off"'))}`,cancel()+submit('Consultar comanda'),data=>{
-    const code=String(data.get('code')).trim();
-    const target=openCheck(r,code);
-    if (!target) return modalError('Comanda aberta não localizada. Confirme o código com o garçom.');
-    const oldCode=route.check || '_guest';
-    if (oldCode==='_guest' && cartFor(r,null).length) {
-      const destination=cartFor(r,code);
-      for (const line of cartFor(r,null)) {
-        const existing=destination.find(item=>item.product===line.product && item.note===line.note);
-        if (existing && existing.quantity+line.quantity<=99) existing.quantity+=line.quantity;
+    panel(queueView==='panel'?'Pedidos em andamento':'Pedidos ativos',queueView==='  if (existing && existing.quantity+line.quantity<=99) existing.quantity+=line.quantity;
         else destination.push(line);
       }
       r.carts[code]=destination;
@@ -808,72 +219,7 @@ function sendOrder(r) {
   for (const line of cart) {
     const p=byId(r.products,line.product);
     const category=p && categoryOf(r,p);
-    if (!p?.active || !byId(r.sectors,category?.sector)) return modalError(`${line.name} está indisponível. Remova o item e tente novamente.`);
-    const items=groups.get(category.sector) || [];
-    items.push({...line, name:p.name,price:p.price});
-    groups.set(category.sector,items);
-  }
-  for (const [sector,items] of groups) {
-    const number=r.nextOrder++;
-    const order={id:uid(),number,check:c.id,sector,status:'new',created:now(),delivered:null,items};
-    r.orders.push(order);
-  }
-  r.historyAccess[c.code]=true;
-  delete r.carts[c.code];
-  complete('Pedido enviado aos setores responsáveis.');
-}
-
-function callWaiter(r) {
-  const c=openCheck(r,route.check);
-  if (!c) { showClientCheck(r); return; }
-  if (r.calls.some(call=>call.check===c.id && call.status==='open')) { notify('O garçom já foi chamado para esta mesa.'); return; }
-  const text=r.callFee ? `Enviar chamado para ${tableName(r,c.table)}? O valor de ${money(r.callFee)} será registrado após o atendimento.` : `Enviar chamado para ${tableName(r,c.table)}?`;
-  confirmAction('Chamar garçom',text,'Enviar chamado',()=>{
-    if (!openCheck(r,c.code)) return modalError('A comanda está encerrada.');
-    r.calls.push({id:uid(),table:c.table,check:c.id,status:'open',created:now(),fee:r.callFee});
-    complete('Garçom chamado.');
-  },'primary');
-}
-
-function showTable(r,t) {
-  const c=r.checks.find(c=>c.table===t.id && c.status==='open');
-  const reservations=r.reservations.filter(res=>res.table===t.id && ['confirmed','arrived'].includes(currentReservation(res)));
-  const details=`<div class="spread">${tag(tableStatus(r,t))}<strong>${t.seats} lugares</strong></div>${c && managesChecks() ? `<div class="summary"><strong>${esc(c.name)}</strong><p class="small">Código ${esc(c.code)} · ${money(checkTotals(r,c.id).total)} confirmado</p></div>`:''}${reservations.map(res=>`<div class="spread"><span>${esc(res.name)} · ${dateLabel(res.date)} ${esc(res.start)}</span>${btn('Ver reserva','reservation-detail',{id:res.id,className:'tiny'})}</div>`).join('')}`;
-  let actions='';
-  if (c && managesChecks()) actions=btn('QR Code','qr',{id:c.id,symbol:'qr'})+link('Ver comanda',`#comanda?id=${encodeURIComponent(c.id)}`,'tabs','primary');
-  if (!c && !t.archived && managesChecks()) actions=btn('Abrir comanda','check-form',{id:t.id,symbol:'plus',className:'primary'});
-  if (!t.archived && canReserve()) actions+=btn('Agendar reserva','reservation-form',{value:t.id,symbol:'reservations'});
-  if (isManager()) actions+=btn(t.archived?'Reativar mesa':'Arquivar mesa','archive-table',{id:t.id,className:t.archived?'':'danger'});
-  openModal(t.name,details,actions);
-}
-
-function tableForm(r,id) {
-  if (!isManager()) return;
-  const table=byId(r.tables,id);
-  const fields=field('Nome da mesa',input('name',table?.name,'required maxlength="45"'))+field('Lugares',input('seats',table?.seats || 4,'type="number" min="1" max="99" required'));
-  showForm(table?'Editar mesa':'Nova mesa',fields,data=>{
-    const name=String(data.get('name')).trim();
-    if (!name) return modalError('Informe o nome da mesa.');
-    if (r.tables.some(t=>t!==table && normalize(t.name)===normalize(name))) return modalError('Já existe uma mesa com este nome.');
-    const seats=Number(data.get('seats'));
-    if (table && r.reservations.some(res=>res.table===table.id && ['confirmed','arrived'].includes(currentReservation(res)) && res.party>seats)) return modalError('Há uma reserva ativa que precisa de mais lugares.');
-    if (table) Object.assign(table,{name,seats});
-    else r.tables.push({id:uid(),name,seats,archived:false});
-    complete(table?'Mesa atualizada.':'Mesa cadastrada.');
-  });
-}
-
-function archiveTable(r,t) {
-  if (!isManager()) return;
-  if (!t.archived && tableStatus(r,t)!=='available') { notify('Encerre a comanda e as reservas ativas antes de arquivar.'); return; }
-  if (t.archived) { t.archived=false; complete('Mesa reativada.'); return; }
-  confirmAction('Arquivar mesa',`${t.name} sairá da lista de mesas disponíveis. O histórico será preservado.`,'Arquivar',()=>{t.archived=true;complete('Mesa arquivada.');});
-}
-
-function reservationForm(r,tableId) {
-  if (!canReserve()) return;
-  const tables=r.tables.filter(t=>!t.archived);
-  if (!tables.length) { notify('Cadastre uma mesa ativa para fazer uma reserva.'); return; }
+    if (!p?.active || !byId(rf (!tables.length) { notify('Cadastre uma mesa ativa para fazer uma reserva.'); return; }
   const fields=field('Nome do cliente',input('name','','required maxlength="70"'),'full')+field('Mesa',select('table',placeholderOption('Selecione a mesa',tables),tableId,'required'))+field('Pessoas',input('party',2,'required type="number" min="1" max="99"'))+field('Data',input('date',day(),`required type="date" min="${day()}"`))+field('Telefone',input('contact','','type="tel" maxlength="22"'))+field('Horário de chegada',input('start','','required type="time"'))+field('Horário de saída',input('end','','required type="time"'))+field('Observações',textarea('note'),'full');
   showForm('Agendar reserva',fields,data=>{
     const res=Object.fromEntries(data);
@@ -881,274 +227,9 @@ function reservationForm(r,tableId) {
     res.party=Number(res.party);
     const table=byId(tables,res.table);
     if (!res.name || !table) return modalError('Informe o nome do cliente e selecione uma mesa.');
-    if (res.party>table.seats) return modalError(`${table.name} tem ${table.seats} lugares.`);
-    if (res.end<=res.start || res.date<day() || res.date===day() && res.end<=clock()) return modalError('Escolha um horário de saída posterior à chegada e ainda disponível.');
-    const overlaps=r.reservations.some(item=>item.table===table.id && item.date===res.date && ['confirmed','arrived'].includes(currentReservation(item)) && item.start<res.end && res.start<item.end);
-    if (overlaps) return modalError('A mesa já tem uma reserva que coincide com esse horário.');
-    r.reservations.push({...res,id:uid(),status:'confirmed'});
-    reservationView='active';
-    complete('Reserva agendada.');
-  },'Confirmar reserva');
-}
-
-function showReservation(r,res) {
-  const status=currentReservation(res);
-  const body=`<div class="spread"><strong>${esc(tableName(r,res.table))}</strong>${tag(status)}</div><div class="summary"><p>${dateLabel(res.date)} · ${esc(res.start)}–${esc(res.end)}</p><p>${res.party} ${res.party===1?'pessoa':'pessoas'}</p>${res.contact?`<p>${esc(res.contact)}</p>`:''}${res.note?`<p>${esc(res.note)}</p>`:''}</div>`;
-  const actions=canReserve() ? (status==='confirmed'?btn('Confirmar chegada','reservation-status',{id:res.id,value:'arrived',className:'primary'})+btn('Cancelar reserva','reservation-status',{id:res.id,value:'cancelled',className:'danger'}):status==='arrived'?btn('Finalizar reserva','reservation-status',{id:res.id,value:'finished'}):'') : '';
-  openModal(res.name,body,actions);
-}
-
-function changeReservation(r,res,next) {
-  if (!canReserve()) return;
-  const status=currentReservation(res);
-  if (status==='confirmed' && next==='arrived') {
-    if (res.date!==day()) { modalError('A chegada só pode ser registrada no dia da reserva.'); return; }
-    if (r.checks.some(c=>c.table===res.table && c.status==='open')) { modalError('Encerre a comanda em uso antes de confirmar a chegada.'); return; }
-    res.status=next;
-    complete('Chegada confirmada.');
-  }
-  if (status==='confirmed' && next==='cancelled') confirmAction('Cancelar reserva',`Cancelar a reserva de ${res.name} em ${tableName(r,res.table)}?`,'Cancelar reserva',()=>{res.status=next;complete('Reserva cancelada.');});
-  if (status==='arrived' && next==='finished') { res.status=next;complete('Reserva finalizada.'); }
-}
-
-function checkForm(r,tableId) {
-  if (!managesChecks()) return;
-  const tables=r.tables.filter(t=>!t.archived && !r.checks.some(c=>c.table===t.id && c.status==='open'));
-  if (!tables.length) { notify('Nenhuma mesa está disponível para abrir uma comanda.'); return; }
-  const staff=r.staff.filter(s=>s.role==='waiter' && s.active);
-  const fields=field('Mesa',select('table',placeholderOption('Selecione a mesa',tables),tableId,'required'))+field('Garçom',select('staff',placeholderOption('Sem atribuição',staff),staff[0]?.id))+field('Nome da comanda',input('name','','maxlength="60" placeholder="Ex.: Comanda da Mesa 03"'),'full');
-  showForm('Abrir comanda',fields,data=>{
-    const table=byId(tables,data.get('table'));
-    if (!table || r.checks.some(c=>c.table===table.id && c.status==='open')) return modalError('Selecione uma mesa sem comanda aberta.');
-    const c={id:uid(),code:String(r.nextCheck++),table:table.id,name:String(data.get('name')).trim()||`Comanda da ${table.name}`,staff:String(data.get('staff')),status:'open',opened:now()};
-    r.checks.push(c);
-    complete('Comanda aberta.');
-    navigate(`#comanda?id=${encodeURIComponent(c.id)}`);
-  },'Abrir comanda');
-}
-
-function payCheck(r,c) {
-  if (!managesChecks() || c.status!=='open') return;
-  const totals=checkTotals(r,c.id);
-  const pending=totals.orders.some(o=>statesInProgress.includes(o.status)) || r.calls.some(call=>call.check===c.id && call.status==='open');
-  if (pending) { notify('Há pedidos ou chamados pendentes nesta comanda.'); return; }
-  const paymentOptions=totals.total?[['Pix','Pix'],['Cartão','Cartão'],['Dinheiro','Dinheiro']]:[['Sem cobrança','Sem cobrança']];
-  const body=`<div class="summary"><div class="spread total"><span>Valor a registrar</span><strong>${money(totals.total)}</strong></div></div>${field('Forma de pagamento',select('method',paymentOptions))}<p class="small">O pagamento é simulado. Ao confirmar, o código deixa de aceitar novos pedidos.</p>`;
-  openModal('Realizar pagamento',body,cancel()+submit('Registrar e encerrar'),data=>{
-    if (c.status!=='open' || checkTotals(r,c.id).orders.some(o=>statesInProgress.includes(o.status)) || r.calls.some(call=>call.check===c.id && call.status==='open')) return modalError('A comanda mudou. Abra novamente para conferir a situação.');
-    Object.assign(c,{status:'ended',paid:checkTotals(r,c.id).total,method:data.get('method'),closed:now()});
-    delete r.carts[c.code];
-    complete('Pagamento registrado. Comanda encerrada.');
-  });
-}
-
-function showQr(r,c) {
-  const destination = new URL(clientHref(r,c.code),location.href);
-  openModal(`QR Code · ${tableName(r,c.table)}`,`<canvas class="qr-img" aria-label="QR Code para o cardápio da mesa"></canvas><p class="subtle">Comanda ${esc(c.code)} · Abra o cardápio de demonstração.</p>`,btn('Copiar link','copy',{value:destination.href,symbol:'link'})+link('Abrir cardápio',destination.hash,'eye','primary'));
-  const canvas=dialog.querySelector('canvas');
-  if (!drawDemoQr(destination.href,canvas)) canvas.hidden=true;
-}
-
-let catalogDraft = null;
-let selectedCatalogCategory = '';
-
-function catalogOrder(r) {
-  const draft = catalogDraft?.restaurant === r.id ? catalogDraft : null;
-  const ordered = (items, ids) => {
-    const byKey = new Map(items.map(item => [item.id, item]));
-    return [...(ids || []).filter(id => byKey.has(id)).map(id => byKey.get(id)), ...items.filter(item => !ids?.includes(item.id))];
-  };
-  return {categories: ordered(r.categories, draft?.categories), products: ordered(r.products, draft?.products)};
-}
-
-function playlistHandle(id, name, kind) {
-  return `<button type="button" class="playlist-handle" data-playlist-handle="${esc(id)}" data-kind="${kind}" aria-label="Arrastar ${esc(name)}" aria-describedby="playlist-help"><span aria-hidden="true">⠿</span></button>`;
-}
-
-function categoryPlaylist(r, categories, selected) {
-  const rows = categories.map((category, index) => {
-    const count = r.products.filter(product => product.category === category.id).length;
-    return `<li class="playlist-row category-playlist-row${selected === category.id ? ' selected' : ''}" data-playlist-id="${esc(category.id)}">${playlistHandle(category.id, category.name, 'categories')}<span class="playlist-position">${index + 1}</span><button type="button" class="category-choice" data-action="catalog-category" data-id="${esc(category.id)}"${selected === category.id ? ' aria-pressed="true"' : ''}><strong>${esc(category.name)}</strong><small>${esc(sectorName(r, category.sector))} · ${count} ${count === 1 ? 'produto' : 'produtos'}</small></button><div class="playlist-actions">${btn('Editar','category-form',{id:category.id,className:'tiny'})}${btn('Ações da categoria','entity-menu',{id:category.id,value:'category',symbol:'more',hide:true,className:'tiny'})}</div></li>`;
-  }).join('');
-  return `<ul class="playlist-list" data-playlist-kind="categories" aria-label="Categorias em ordem">${rows}</ul>${!rows ? `<div class="panel-body">${empty('Crie uma categoria antes de adicionar produtos.')}</div>` : ''}`;
-}
-
-function renderCatalog(r) {
-  const {categories, products} = catalogOrder(r);
-  const selected = byId(categories, selectedCatalogCategory) || categories[0];
-  const dirty = catalogDraft?.restaurant === r.id;
-  const bar = tabs([['products','Produtos'],['categories','Categorias'],['preview','Prévia']],catalogView,'catalog-view');
-  const actions = catalogView === 'preview'
-    ? link('Abrir cardápio',clientHref(r,r.checks.find(c=>c.status==='open')?.code),'eye','primary')
-    : btn('Cancelar alterações','catalog-order-cancel',{disabled:!dirty}) + btn('Salvar ordem','catalog-order-save',{className:'primary',disabled:!dirty}) + btn(catalogView==='products'?'Novo produto':'Nova categoria',catalogView==='products'?'product-form':'category-form',{symbol:'plus'});
-  const head = pageHead('Cardápio','Organize as categorias e os produtos na ordem em que aparecem para o cliente.',actions) + bar;
-  if (catalogView === 'preview') return head + panel('Prévia do estabelecimento',`<div class="panel-body stack"><div class="row"><span class="mark">${r.logo?photo(r.logo):icon('catalog')}</span><div><h3>${esc(r.name)}</h3><p class="small">${esc(r.subtitle)}</p></div></div><div class="spread">${link('Ver cardápio em tela cheia',clientHref(r,r.checks.find(c=>c.status==='open')?.code),'eye')}${link('Personalizar cores e logo','#settings','settings')}</div><iframe class="menu-preview" src="${esc(new URL(`?preview=1${clientHref(r,r.checks.find(c=>c.status==='open')?.code)}`,location.href).href)}" title="Prévia do cardápio do cliente" loading="lazy"></iframe></div>`);
-  const help = `<p class="playlist-help" id="playlist-help"><span class="playlist-help-grip" aria-hidden="true">⠿</span> Arraste pela alça à esquerda para mudar a posição e clique em <strong>Salvar ordem</strong>.<span class="sr-only"> Com a alça focada, use Alt mais seta para cima ou para baixo para mover pelo teclado.</span>${dirty ? '<span class="tag new">Ordem ainda não salva</span>' : ''}</p>`;
-  const categoryPanel = panel('Categorias',categoryPlaylist(r,categories,catalogView==='products'?selected?.id:null));
-  if (catalogView === 'categories') return head + help + `<div class="category-playlist-full">${categoryPanel}</div>`;
-  const items = products.filter(product => product.category === selected?.id);
-  const rows = items.map((product, index) => `<li class="playlist-row product-playlist-row" data-playlist-id="${esc(product.id)}">${playlistHandle(product.id,product.name,'products')}<span class="playlist-position">${index + 1}</span>${photo(product.image,'playlist-cover')}<div class="playlist-title"><strong>${esc(product.name)}</strong><small>${esc(product.description)}</small></div><strong class="playlist-price">${money(product.price)}</strong><span class="playlist-visibility">${product.active?'Visível':'Oculto'}</span><div class="playlist-actions">${btn('Editar','product-form',{id:product.id,className:'tiny'})}${btn('Ações do produto','entity-menu',{id:product.id,value:'product',symbol:'more',hide:true,className:'tiny'})}</div></li>`).join('');
+    if (res.partyclass="playlist-price">${money(product.price)}</strong><span class="playlist-visibility">${product.active?'Visível':'Oculto'}</span><div class="playlist-actions">${btn('Editar','product-form',{id:product.id,className:'tiny'})}${btn('Ações do produto','entity-menu',{id:product.id,value:'product',symbol:'more',hide:true,className:'tiny'})}</div></li>`).join('');
   const listHead = `<div class="playlist-column-head" aria-hidden="true"><span></span><span>#</span><span class="playlist-track-label">Produto</span><span>Preço</span><span>Status</span><span>Ações</span></div>`;
-  const productPanel = panel(selected?.name || 'Produtos',listHead + `<ul class="playlist-list" data-playlist-kind="products" data-category="${esc(selected?.id || '')}" aria-label="Produtos de ${esc(selected?.name || 'categoria')}">${rows}</ul>${!rows?`<div class="panel-body">${empty('Nenhum produto nesta categoria.')}</div>`:''}`,`${items.length} ${items.length===1?'produto':'produtos'}${selected?' · '+sectorName(r,selected.sector):''}`);
-  return head + help + `<div class="catalog-playlists">${categoryPanel}${productPanel}</div>`;
-}
-
-function rememberCatalogOrder(r, kind, category, ids) {
-  const current = catalogOrder(r);
-  const draft = {restaurant:r.id,categories:current.categories.map(item=>item.id),products:current.products.map(item=>item.id)};
-  if (kind === 'categories') draft.categories = ids;
-  else {
-    let index = 0;
-    draft.products = current.products.map(product => product.category===category ? ids[index++] : product.id);
-  }
-  catalogDraft = draft;
-}
-
-function bindCatalogPlaylists(r) {
-  for (const list of app.querySelectorAll('[data-playlist-kind]')) {
-    let dragging = null;
-    let frame = 0;
-    const kind = list.dataset.playlistKind;
-    const remember = () => rememberCatalogOrder(r,kind,list.dataset.category,[...list.children].map(row=>row.dataset.playlistId));
-    const restoreFocus = id => [...app.querySelectorAll('[data-playlist-handle]')].find(handle=>handle.dataset.playlistHandle===id && handle.dataset.kind===kind)?.focus({preventScroll:true});
-    const numberRows = () => [...list.children].forEach((item,index)=>{
-      item.querySelector('.playlist-position').textContent = index + 1;
-      if (item.classList.contains('playlist-drop-slot')) item.dataset.dropPosition = `Soltar aqui · posição ${index + 1}`;
-    });
-    const stop = (cancelled = false) => {
-      cancelAnimationFrame(frame);
-      if (!dragging) return;
-      const {row, pointerId, original, preview} = dragging;
-      dragging = null;
-      preview.remove();
-      row.classList.remove('playlist-drop-slot');
-      delete row.dataset.dropPosition;
-      list.classList.remove('playlist-drag-active');
-      document.removeEventListener('keydown',cancelWithEscape);
-      if (cancelled) {
-        const rows = new Map([...list.children].map(item=>[item.dataset.playlistId,item]));
-        original.forEach(id=>list.append(rows.get(id)));
-      }
-      numberRows();
-      if (list.hasPointerCapture(pointerId)) list.releasePointerCapture(pointerId);
-      if (!list.isConnected) return;
-      const ids = [...list.children].map(item=>item.dataset.playlistId);
-      if (ids.some((id,index)=>id!==original[index])) {
-        const scrollTop = list.scrollTop;
-        remember();
-        render();
-        const updatedList = app.querySelector(`[data-playlist-kind="${kind}"]`);
-        updatedList.scrollTop = scrollTop;
-        restoreFocus(row.dataset.playlistId);
-        notify('Posição alterada. Clique em Salvar ordem para confirmar.');
-      } else restoreFocus(row.dataset.playlistId);
-    };
-    const cancelWithEscape = event => {
-      if (event.key !== 'Escape' || !dragging) return;
-      event.preventDefault();
-      stop(true);
-    };
-    const moveSlot = (row,next) => {
-      if (row.nextElementSibling === next) return;
-      const positions = new Map([...list.children].map(item=>[item,item.getBoundingClientRect().top]));
-      list.insertBefore(row,next);
-      for (const item of list.children) {
-        item.getAnimations().forEach(animation=>animation.cancel());
-        const delta = positions.get(item) - item.getBoundingClientRect().top;
-        if (item !== row && delta && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-          item.animate([{transform:`translateY(${delta}px)`},{transform:'translateY(0)'}],{duration:180,easing:'ease-out'});
-        }
-      }
-      numberRows();
-    };
-    const move = () => {
-      if (!dragging || !list.isConnected) { stop(true); return; }
-      const {x,y,row,preview,offsetX,offsetY} = dragging;
-      preview.style.transform = `translate3d(${x-offsetX}px,${y-offsetY}px,0)`;
-      const box = list.getBoundingClientRect();
-      if (x >= box.left - 24 && x <= box.right + 24) {
-        const speed = y<box.top+38 ? -15 : y>box.bottom-38 ? 15 : 0;
-        if (speed) list.scrollTop += speed;
-        const candidates = [...list.children].filter(item=>item!==row);
-        const next = candidates.find(item=>{
-          const bounds = item.getBoundingClientRect();
-          return y < bounds.top + bounds.height / 2;
-        }) || null;
-        moveSlot(row,next);
-      }
-      frame = requestAnimationFrame(move);
-    };
-    list.addEventListener('pointerdown',event=>{
-      const handle = event.target.closest('[data-playlist-handle]');
-      if (!handle || event.button!==0) return;
-      event.preventDefault();
-      handle.focus({preventScroll:true});
-      list.setPointerCapture(event.pointerId);
-      const row = handle.closest('[data-playlist-id]');
-      const bounds = row.getBoundingClientRect();
-      const preview = row.cloneNode(true);
-      preview.classList.add('playlist-drag-preview');
-      preview.removeAttribute('data-playlist-id');
-      preview.setAttribute('aria-hidden','true');
-      preview.inert = true;
-      preview.style.width = `${bounds.width}px`;
-      preview.style.height = `${bounds.height}px`;
-      preview.style.transform = `translate3d(${bounds.left}px,${bounds.top}px,0)`;
-      document.body.append(preview);
-      dragging = {row,preview,pointerId:event.pointerId,x:event.clientX,y:event.clientY,offsetX:event.clientX-bounds.left,offsetY:event.clientY-bounds.top,original:[...list.children].map(item=>item.dataset.playlistId)};
-      row.classList.add('playlist-drop-slot');
-      list.classList.add('playlist-drag-active');
-      numberRows();
-      document.addEventListener('keydown',cancelWithEscape);
-      frame = requestAnimationFrame(move);
-    });
-    list.addEventListener('pointermove',event=>{
-      if (dragging && dragging.pointerId===event.pointerId) Object.assign(dragging,{x:event.clientX,y:event.clientY});
-    });
-    list.addEventListener('pointerup',()=>stop(false));
-    list.addEventListener('pointercancel',()=>stop(true));
-    list.addEventListener('lostpointercapture',()=>stop(true));
-    list.addEventListener('keydown',event=>{
-      const row = event.target.closest('[data-playlist-id]');
-      if (!event.target.matches('[data-playlist-handle]') || !event.altKey || !['ArrowUp','ArrowDown'].includes(event.key)) return;
-      event.preventDefault();
-      const neighbor = event.key==='ArrowUp'?row.previousElementSibling:row.nextElementSibling;
-      if (!neighbor) return;
-      list.insertBefore(row,event.key==='ArrowUp'?neighbor:neighbor.nextSibling);
-      remember();
-      const scrollTop = list.scrollTop;
-      render();
-      const updatedList = app.querySelector(`[data-playlist-kind="${kind}"]`);
-      updatedList.scrollTop = scrollTop;
-      restoreFocus(row.dataset.playlistId);
-    });
-  }
-}
-
-function saveCatalogOrder(r) {
-  if (!isManager() || catalogDraft?.restaurant!==r.id) return;
-  const ordered = catalogOrder(r);
-  const updated = {...r,categories:ordered.categories,products:ordered.products};
-  const next = {...state,restaurants:state.restaurants.map(item=>item===r?updated:item)};
-  if (!writeState(next)) { notify('Não foi possível salvar. Tente novamente.'); return; }
-  Object.assign(r,updated);
-  catalogDraft = null;
-  render();
-  notify('Ordem das categorias e dos produtos salva.');
-}
-
-function categoryForm(r,id) {
-  if (!r.sectors.length) { notify('Cadastre um setor antes de criar uma categoria.'); return; }
-  const c=byId(r.categories,id);
-  const fields=field('Nome',input('name',c?.name,'required maxlength="55"'))+field('Setor responsável',select('sector',choiceRows(r.sectors),c?.sector,'required'));
-  showForm(c?'Editar categoria':'Nova categoria',fields,data=>{
-    const name=String(data.get('name')).trim();
-    const sector=String(data.get('sector'));
-    if (!name || !byId(r.sectors,sector)) return modalError('Informe o nome e o setor responsável.');
-    if (r.categories.some(item=>item!==c && normalize(item.name)===normalize(name))) return modalError('Já existe uma categoria com este nome.');
-    if (c) Object.assign(c,{name,sector});
-    else r.categories.push({id:uid(),name,sector});
-    complete(c?'Categoria atualizada.':'Categoria cadastrada.');
+  const productPanel = panel(selected?.name || 'Produtos',listHead + `<ul class="playlist-list" data-playlist-kind="products" data-category="${esc(selected?.id || '')}" aria-label="Produtos de ${esc(selected?.name || 'categoria')}">${rows}</ul>${!rows?`<div class="panel-body">${empty('Nenhum produto nesta categoria.')}</div>`:''}`,`${items.length} ${items.length===1?'produto':'produtos'}${seria atualizada.':'Categoria cadastrada.');
   });
 }
 
@@ -1161,38 +242,7 @@ function removeCategory(r,c) {
     const target=byId(alternatives,data.get('category'));
     if (products.length && !target) return modalError('Escolha uma categoria de destino.');
     products.forEach(p=>p.category=target.id);
-    r.categories=r.categories.filter(item=>item!==c);
-    complete('Categoria excluída.');
-  });
-}
-
-function productForm(r,id) {
-  if (!r.categories.length) { notify('Cadastre uma categoria antes de criar um produto.'); return; }
-  const p=byId(r.products,id);
-  const fields=field('Nome',input('name',p?.name,'required maxlength="70"'),'full')+field('Categoria',select('category',choiceRows(r.categories),p?.category,'required'))+field('Preço (R$)',input('price',p?(p.price/100).toFixed(2).replace('.',','):'','required inputmode="decimal" maxlength="10" placeholder="6,50"'))+field('Descrição',textarea('description',p?.description),'full')+field('URL da imagem',input('image',p?.image,'type="url" placeholder="https://" maxlength="650"'),'full')+`<label class="check full"><input type="checkbox" name="active" ${p?.active===false?'':'checked'}> Visível no cardápio</label>`;
-  showForm(p?'Editar produto':'Novo produto',fields,data=>{
-    const name=String(data.get('name')).trim();
-    const price=parsePrice(data.get('price'));
-    const category=String(data.get('category'));
-    const image=String(data.get('image')).trim();
-    if (!name || price===null || !byId(r.categories,category)) return modalError('Informe nome, categoria e preço válido. Exemplo de preço: 6,50.');
-    if (image && !safeImage(image)) return modalError('Use uma URL HTTPS para a imagem.');
-    const fields={name,price,category,description:String(data.get('description')).trim(),image,active:data.has('active')};
-    if (p) Object.assign(p,fields);
-    else r.products.push({id:uid(),...fields});
-    complete(p?'Produto atualizado.':'Produto cadastrado.');
-  });
-}
-
-function parsePrice(value) {
-  const match=String(value??'').trim().match(/^(\d{1,6})(?:[.,](\d{1,2}))?$/);
-  return match?Number(match[1])*100+Number((match[2]||'').padEnd(2,'0')):null;
-}
-
-function renderTeam(r) {
-  const staffView=teamView==='staff';
-  const rows=staffView?r.staff.map(s=>`<article class="list-row"><div class="list-title"><span class="ico">${icon('team')}</span><div><h3>${esc(s.name)}</h3><p class="small">${esc(roles[s.role]?.name)} · ${esc(s.login)} · ${s.active?'Ativo':'Inativo'}${s.sectors.length?` · ${esc(s.sectors.map(id=>sectorName(r,id)).join(', '))}`:''}</p></div></div>${btn('Ações do funcionário','entity-menu',{id:s.id,value:'staff',symbol:'more',hide:true,className:'tiny'})}</article>`).join(''):r.sectors.map(s=>`<article class="list-row"><div class="list-title"><span class="ico">${icon('queue')}</span><div><h3>${esc(s.name)}</h3><p class="small">${esc(screenName(r,s.screen))} · ${r.categories.filter(c=>c.sector===s.id).length} categorias</p></div></div>${btn('Ações do setor','entity-menu',{id:s.id,value:'sector',symbol:'more',hide:true,className:'tiny'})}</article>`).join('');
-  return pageHead('Equipe e setores','Cadastre os perfis da operação e escolha a tela responsável por cada setor.',btn(staffView?'Novo funcionário':'Novo setor',staffView?'staff-form':'sector-form',{symbol:'plus',className:'primary'}))+tabs([['staff','Funcionários'],['sectors','Setores']],teamView,'team-view')+panel(staffView?'Funcionários':'Setores de preparo',rows||`<div class="panel-body">${empty(staffView?'Nenhum funcionário cadastrado.':'Nenhum setor cadastrado.')}</div>`);
+    r.categories=r00e1rio':'Novo setor',staffView?'staff-form':'sector-form',{symbol:'plus',className:'primary'}))+tabs([['staff','Funcionários'],['sectors','Setores']],teamView,'team-view')+panel(staffView?'Funcionários':'Setores de preparo',rows||`<div class="panel-body">${empty(staffView?'Nenhum funcionário cadastrado.':'Nenhum setor cadastrado.')}</div>`);
 }
 
 function staffForm(r,id) {
@@ -1249,161 +299,7 @@ function reportData(r,start=reportStart,end=reportEnd) {
 
 function renderReports(r) {
   const data=reportData(r);
-  const reportRows=reportView==='ranking'?data.ranking.map((item,index)=>`<div class="list-row"><div><h3>${index+1}. ${esc(item.name)}</h3><p class="small">${item.qty} ${item.qty===1?'unidade entregue':'unidades entregues'}</p></div><strong>${money(item.total)}</strong></div>`).join(''):data.checks.map(c=>`<div class="list-row"><div><h3>${esc(c.name)}</h3><p class="small">${dateLabel(day(new Date(c.closed)))} · ${timeLabel(c.closed)} · ${esc(c.method)}</p></div><strong>${money(c.paid)}</strong></div>`).join('');
-  return pageHead('Relatórios','Consulte os recebimentos e os produtos mais vendidos no período selecionado.',btn('Exportar CSV','export-report',{disabled:reportView==='ranking'?!data.ranking.length:!data.checks.length}))+
-    `<form id="report-filter" class="panel panel-body report-filter">${field('De',input('start',reportStart,'type="date" required'))}${field('Até',input('end',reportEnd,'type="date" required'))}${submit('Aplicar período')}${btn('Hoje','report-today')}${btn('Últimos 7 dias','report-week')}<p class="error full" role="alert" hidden></p></form><div class="stack"><section class="metrics report-metrics" aria-label="Resumo do período">${metric('Recebido',money(data.revenue),'Comandas pagas','reports')}${metric('Comandas pagas',data.checks.length,'Registros no período','tabs')}${metric('Pedidos entregues',data.orders.length,'Entregas confirmadas','orders')}${metric('Itens entregues',data.ranking.reduce((n,item)=>n+item.qty,0),'Unidades registradas','catalog')}</section></div>`+tabs([['day','Relatório do dia'],['ranking','Mais vendidos']],reportView,'report-view')+panel(reportView==='ranking'?'Produtos mais vendidos':'Comandas pagas',reportRows||`<div class="panel-body">${empty('Nenhum resultado para este período.')}</div>`,`${dateLabel(reportStart)} a ${dateLabel(reportEnd)}`);
-}
-
-function exportReport(r) {
-  const data=reportData(r);
-  const rows=reportView==='ranking'?[['Produto','Quantidade','Valor'],...data.ranking.map(item=>[item.name,item.qty,money(item.total)])]:[['Comanda','Data','Forma de pagamento','Valor'],...data.checks.map(c=>[c.name,dateLabel(day(new Date(c.closed))),c.method,money(c.paid)])];
-  const csvCell=value=>{
-    const raw=String(value??'');
-    const safe=/^[\s]*[=+@-]/.test(raw)?`'${raw}`:raw;
-    return `"${safe.replaceAll('"','""')}"`;
-  };
-  const file=new Blob(['\ufeff'+rows.map(row=>row.map(csvCell).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'});
-  const url=URL.createObjectURL(file);
-  const a=document.createElement('a');
-  a.href=url;
-  a.download=`emenu-${reportView}-${reportStart}-${reportEnd}.csv`;
-  a.click();
-  setTimeout(()=>URL.revokeObjectURL(url),1000);
-}
-
-function renderSettings(r) {
-  const rows=r.screens.map(s=>`<div class="list-row"><div><h3>${esc(s.name)}</h3><p class="small">${s.id===r.queueScreen?'Tela da fila geral':esc(r.sectors.filter(x=>x.screen===s.id).map(x=>x.name).join(', ') || 'Sem setor vinculado')}</p></div>${btn('Editar tela','screen-form',{id:s.id,className:'tiny'})}</div>`).join('');
-  const body=`<div class="list-row"><div class="list-title"><span class="mark">${r.logo?photo(r.logo):icon('catalog')}</span><div><h3>${esc(r.name)}</h3><p class="small">${esc(r.subtitle)}</p></div></div>${btn('Ações do estabelecimento','restaurant-menu',{symbol:'more',hide:true,className:'tiny'})}</div><div class="list-row"><div><h3>Identidade do cardápio</h3><p class="small">Logo, cor principal e fundo</p></div>${btn('Personalizar','restaurant-form',{className:'tiny'})}</div><div class="list-row"><div><h3>Chamar garçom</h3><p class="small">${r.callFee?money(r.callFee)+' por chamado atendido':'Sem cobrança'}</p></div>${btn('Configurar','call-fee',{className:'tiny'})}</div>`;
-  return pageHead('Estabelecimento','Gerencie o cardápio do cliente e o destino dos pedidos.',btn('Novo estabelecimento','restaurant-form',{value:'new',symbol:'plus',className:'primary'}))+`<div class="stack"><div class="row"><label class="row">Estabelecimento ${select('restaurant',choiceRows(state.restaurants),r.id)}</label>${link('Prévia do cardápio',clientHref(r,r.checks.find(c=>c.status==='open')?.code),'eye')}</div>${panel('Configurações',body)}${panel('Telas de pedidos',rows+`<div class="list-row"><label class="row">Tela da fila geral ${select('queue-screen',choiceRows(r.screens),r.queueScreen)}</label>${btn('Nova tela','screen-form',{symbol:'plus'})}</div>`)}</div>`;
-}
-
-function restaurantForm(r,creating) {
-  const current=creating?makeRestaurant('', ''):r;
-  const existingLogo=current.logo && !current.logo.startsWith('data:')?current.logo:'';
-  const fields=field('Nome do estabelecimento',input('name',current.name,'required maxlength="70"'),'full')+field('Descrição do cardápio',textarea('subtitle',current.subtitle),'full')+field('Cor principal',input('accent',allowedColor(current.accent,menuPalette.accent),'type="color" class="swatch"'))+field('Fundo do cardápio',input('background',allowedColor(current.background,menuPalette.background),'type="color" class="swatch"'))+field('URL HTTPS da logo',input('logo',existingLogo,'type="url" placeholder="https://" maxlength="650"'),'full')+field('Ou enviar imagem (até 400 KB)','<input type="file" name="image" accept="image/png,image/jpeg,image/webp,image/gif">','full')+(current.logo?'<label class="check full"><input type="checkbox" name="remove-logo"> Remover a logo atual</label>':'');
-  showForm(creating?'Novo estabelecimento':'Personalizar estabelecimento',fields,data=>{
-    const name=String(data.get('name')).trim();
-    const source=String(data.get('logo')).trim();
-    const image=data.get('image');
-    if (!name || state.restaurants.some(x=>x!==current && normalize(x.name)===normalize(name))) return modalError('Informe um nome de estabelecimento que ainda não esteja em uso.');
-    if (source && !safeImage(source)) return modalError('Informe uma URL HTTPS válida.');
-    const save=logo=>{
-      const branding={name,subtitle:String(data.get('subtitle')).trim(),accent:data.get('accent'),background:data.get('background'),logo};
-      if (creating) { const created={...makeRestaurant(uid(),name),...branding}; state.restaurants.push(created); state.active=created.id; }
-      else Object.assign(r,branding);
-      complete(creating?'Estabelecimento cadastrado.':'Estabelecimento atualizado.');
-    };
-    if (image?.size) {
-      if (image.size>400*1024 || !/^image\/(png|jpeg|webp|gif)$/.test(image.type)) return modalError('Escolha uma imagem PNG, JPG, WebP ou GIF de até 400 KB.');
-      const reader=new FileReader();
-      const modal=currentModal;
-      reader.addEventListener('load',()=>{if (dialog.open && currentModal===modal) save(reader.result);});
-      reader.addEventListener('error',()=>{if (dialog.open && currentModal===modal) modalError('Não foi possível carregar a imagem.');});
-      reader.readAsDataURL(image);
-      return;
-    }
-    save(data.has('remove-logo')?'':source || (current.logo.startsWith('data:')?current.logo:''));
-  });
-}
-
-function screenForm(r,id) {
-  const screen=byId(r.screens,id);
-  showForm(screen?'Editar tela':'Nova tela',field('Nome da tela',input('name',screen?.name,'required maxlength="50"'),'full'),data=>{
-    const name=String(data.get('name')).trim();
-    if (!name || r.screens.some(s=>s!==screen && normalize(s.name)===normalize(name))) return modalError('Informe um nome de tela que ainda não esteja em uso.');
-    if (screen) screen.name=name;
-    else r.screens.push({id:uid(),name});
-    complete(screen?'Tela atualizada.':'Tela cadastrada.');
-  });
-}
-
-function renderReview(r) {
-  const steps=[
-    ['Cardápio no celular','Abra o cardápio, escolha Limonada da casa e aumente para duas unidades. O carrinho deve exibir R$ 13,00 e pedir confirmação antes de retirar a última unidade.',clientHref(r,'2401'),'Abrir cardápio'],
-    ['Da cozinha até o pagamento','Envie o pedido, mude para Cozinheiro para processar pedidos do setor Cozinha e para Garçom para confirmar a entrega. Use o perfil Gerente para transitar também pedidos do Bar. Abra a comanda e registre o pagamento depois de concluir as pendências.','#orders','Ver pedidos'],
-    ['Reservas e mesas','Agende uma reserva, consulte a mesa e cancele pela própria reserva. O histórico exibe o cancelamento e libera a mesa para outro agendamento.','#reservations','Ver reservas'],
-    ['Ordem e exclusão de categorias','Mova categorias e produtos. Ao excluir uma categoria em uso, escolha o destino dos produtos. A aba selecionada continua aberta.','#catalog','Ver cardápio da gestão'],
-    ['Telas por setor','Associe as categorias aos setores e os setores às telas. Compare os pedidos no Painel da fila e na Lista de pedidos.','#queue','Ver fila de pedidos'],
-    ['Relatórios por período','Compare o período de hoje com os últimos sete dias. O filtro é aplicado ao relatório do dia e ao ranking de produtos.','#reports','Ver relatórios']
-  ];
-  return pageHead('Roteiro de teste','Explore a demonstração e repita os fluxos com os dados de exemplo.',btn('Restaurar dados da demonstração','reset',{className:'danger'}))+`<div class="tiles review-grid">${steps.map(([title,description,href,label])=>`<article class="panel tile"><h2>${title}</h2><p class="subtle">${description}</p>${link(label,href,'eye')}</article>`).join('')}</div>`;
-}
-
-function advanceOrder(r,order,next) {
-  const expected={new:'preparing',preparing:'ready',ready:'delivered'}[order.status];
-  const permissions=isManager() || (role==='cook' && next!=='delivered') || (role==='waiter' && next==='delivered');
-  if (!expected || next!==expected || !permissions || byId(r.checks,order.check)?.status!=='open') return;
-  if (role==='cook') {
-    const assigned=r.staff.find(s=>s.role==='cook' && s.active)?.sectors || [];
-    if (assigned.length && !assigned.includes(order.sector)) return;
-  }
-  order.status=next;
-  if (next==='delivered') order.delivered=now();
-  persist(`Pedido #${order.number} · ${statusNames[next]}.`);
-}
-
-function cancelOrder(order) {
-  if (!isManager() || !statesInProgress.includes(order.status)) return;
-  confirmAction('Cancelar pedido',`Cancelar o pedido #${order.number}? Ele será registrado no histórico de cancelamentos.`,'Cancelar pedido',()=>{
-    order.status='cancelled';
-    order.cancelled=now();
-    complete('Pedido cancelado.');
-  });
-}
-
-function removeSector(r,sector) {
-  if (r.categories.some(c=>c.sector===sector.id) || r.orders.some(o=>o.sector===sector.id)) {
-    openModal('Setor em uso','<p class="subtle">O setor está vinculado a categorias ou ao histórico de pedidos. Edite o nome ou altere a tela do setor.</p>',btn('Entendi','dismiss'));
-    return;
-  }
-  confirmAction('Excluir setor',`Excluir ${sector.name}?`,'Excluir setor',()=>{
-    r.staff.forEach(member=>member.sectors=member.sectors.filter(id=>id!==sector.id));
-    r.sectors=r.sectors.filter(s=>s!==sector);
-    complete('Setor excluído.');
-  });
-}
-
-function callFeeForm(r) {
-  const active=r.callFee===1;
-  showForm('Chamar garçom',field('Cobrança por chamado atendido',select('fee',[['0','Sem cobrança'],['1','R$ 0,01']],active?'1':'0'),'full')+'<p class="small full">O valor aparece antes de o cliente enviar o chamado e entra na comanda após o atendimento.</p>',data=>{
-    r.callFee=Number(data.get('fee'));
-    complete('Configuração do chamado atualizada.');
-  });
-}
-
-const actions = {
-  dismiss:()=>dialog.close(),
-  'menu-category':(r,id,value)=>{menuCategory=value;render();},
-  product:showProduct,
-  'product-qty':(r,id,value)=>currentModal?.adjust?.(Number(value)),
-  cart:showCart,
-  'cart-qty':(r,id,value)=>changeCart(r,id,Number(value)),
-  'client-check':showClientCheck,
-  'send-order':sendOrder,
-  call:callWaiter,
-  'order-view':(r,id,value)=>{orderView=value;render();},
-  advance:(r,id,value)=>{const o=byId(r.orders,id);if (o) advanceOrder(r,o,value);},
-  'cancel-order':(r,id)=>{const o=byId(r.orders,id);if (o) cancelOrder(o);},
-  'handle-call':(r,id)=>{
-    const call=byId(r.calls,id);
-    if (managesChecks() && call?.status==='open') {call.status='done';call.attended=now();persist('Atendimento concluído.');}
-  },
-  'table-detail':(r,id)=>{const table=byId(r.tables,id);if (table && role!=='cook') showTable(r,table);},
-  'table-form':tableForm,
-  'archive-table':(r,id)=>{const table=byId(r.tables,id);if (table) archiveTable(r,table);},
-  'reservation-form':(r,id,value)=>reservationForm(r,value),
-  'reservation-view':(r,id,value)=>{reservationView=value;render();},
-  'reservation-detail':(r,id)=>{const res=byId(r.reservations,id);if (res && canReserve()) showReservation(r,res);},
-  'reservation-status':(r,id,value)=>{const res=byId(r.reservations,id);if (res) changeReservation(r,res,value);},
-  'check-form':checkForm,
-  pay:(r,id)=>{const c=byId(r.checks,id);if (c) payCheck(r,c);},
-  qr:(r,id)=>{const c=byId(r.checks,id);if (managesChecks() && c?.status==='open') showQr(r,c);},
-  copy:async(r,id,value)=>{
-    try {await navigator.clipboard.writeText(value);notify('Link copiado.');}
-    catch {openModal('Link do cardápio',field('Copie o endereço',input('share-url',value,'readonly')),btn('Fechar','dismiss'));dialog.querySelector('input').select();}
-  },
-  'queue-view':(r,id,value)=>{queueView=value;render();},
-  fullscreen:()=>{if (document.fullscreenElement) document.exitFullscreen();else document.documentElement.requestFullscreen?.().catch(()=>notify('A tela cheia está indisponível neste navegador.'));},
+  const reportRows=reportView==='ranking'?data.ranking.map((item,index)=>`<div class="list-row"><div><h3>$y('A tela cheia está indisponível neste navegador.'));},
   'entity-menu':(r,id,value)=>{if (isManager()) entityMenu(r,value,id);},
   'catalog-view':(r,id,value)=>{catalogView=value;render();},
   'category-form':(r,id)=>{if (isManager()) categoryForm(r,id);},
@@ -1417,96 +313,209 @@ const actions = {
   'staff-form':(r,id)=>{if (isManager()) staffForm(r,id);},
   'staff-toggle':(r,id)=>{const member=byId(r.staff,id);if (isManager() && member) {member.active=!member.active;complete(member.active?'Funcionário ativado.':'Funcionário desativado.');}},
   'sector-form':(r,id)=>{if (isManager()) sectorForm(r,id);},
-  'sector-remove':(r,id)=>{const sector=byId(r.sectors,id);if (isManager() && sector) removeSector(r,sector);},
-  'report-view':(r,id,value)=>{reportView=value;render();},
-  'report-today':()=>{reportStart=day();reportEnd=reportStart;render();},
-  'report-week':()=>{reportEnd=day();reportStart=day(new Date(Date.now()-6*86400000));render();},
-  'export-report':r=>{if (isManager()) exportReport(r);},
-  'restaurant-menu':r=>{if (isManager()) openModal(r.name,'',btn('Editar e personalizar','restaurant-form')+link('Abrir cardápio',clientHref(r),'eye','primary'));},
-  'restaurant-form':(r,id,value)=>{if (isManager()) restaurantForm(r,value==='new');},
-  'screen-form':(r,id)=>{if (isManager()) screenForm(r,id);},
-  'call-fee':r=>{if (isManager()) callFeeForm(r);},
-  reset:()=>{
-    if (!isManager()) return;
-    confirmAction('Restaurar dados da demonstração','As alterações de exemplo neste navegador serão substituídas pelos dados iniciais.','Restaurar',()=>{Object.assign(state,makeSeed());complete('Dados da demonstração restaurados.');});
-  }
+  'sector-remove':(r,id)=>{chvcDpMYXllck5hbWU9IlJlbm92YSBlbSAzIGRpYXM6IDEwLzAyLzE4IiBwaG90b3Nob3A6TGF5ZXJUZXh0PSJSZW5vdmEgZW0gMyBkaWFzOiAxMC8wMi8xOCIvPiA8cmRmOmxpIHBob3Rvc2hvcDpMYXllck5hbWU9IlV0aWxpemFkbzogODQ1LjAwIE1CIGRlIElsaW1pdGFkbyIgcGhvdG9zaG9wOkxheWVyVGV4dD0iVXRpbGl6YWRvOiA4NDUuMDAgTUIgZGUgSWxpbWl0YWRvIi8+IDxyZGY6bGkgcGhvdG9zaG9wOkxheWVyTmFtZT0iISIgcGhvdG9zaG9wOkxheWVyVGV4dD0iISIvPiA8cmRmOmxpIHBob3Rvc2hvcDpMYXllck5hbWU9Ik5vdGlmaWNhw6fDtWVzIiBwaG90b3Nob3A6TGF5ZXJUZXh0PSJOb3RpZmljYcOnw7VlcyIvPiA8cmRmOmxpIHBob3Rvc2hvcDpMYXllck5hbWj0IAZsSzqX6sP9HcSZ2rF0eseGORb5my3K14pGttvQINIoxhLwpOfahwav+nPLE/vTc2Pfdu9MA28uGk1lQ+vGk5v0mgaBnSeKFjQX4CXg+nVOhcAeOdA0rAT7udm/2ni3J4XZmtL6Tr61mUAhgyuLLJreZODaMjUkdDqGNFUSXH+8LxBr25D+RRDcOw+cgvqsamBg3IXxY51qO4FCBlcWWTSAa24fMDyk9zRxaDumKiUktABC+hSAW/Phuxqa2oVTDetZlwkUMriyyKIBXANji6bB3RVYo2aqA4u1bJNeedCs7yzwbh131MzWJ4HC6ka1rMU/FXiSwZXlRQdXCZ5r47C3XgqvgMY9JmPJhaZ9ZmANWwh+7cafsXZuNoUmUDjRAJR1ffFjZXBleZHBbaSnbxDs2iRsm3/HlKu+bcdccA0J32vhGEwynlozGU8O2gqMy+DKIsszMpXpXKujcu5VT49UnuhKQXVlahab1KfAkwyuLDK4KiDNqGZ1oT6sO53aMamPgScZXFleaHBlkUWWf5f8P+e86YMz8YuVAAAAAElFTkSuQmCC" alt="AlphaSignage Gerenciador"><nav aria-label="Contexto do EDS">${['Home','Dashboard','Telas','Mídias','Programação','Relatórios','Faturas','Config','Ferramentas'].map(x=>`<span class="${x==='Ferramentas'?'selected':''}">${x}</span>`).join('')}</nav><div class="eds-account"><span class="avatar">DE</span><div>Conta demonstração<small>Administrador EDS</small></div></div></header><div class="demo-bar"><span>Prévia interativa · dados de exemplo</span><span>Configuração no EDS · atendimento no portal eMenu</span></div><div class="cfg-layout"><main id="conteudo" tabindex="-1" class="cfg-main">${cfgTopNavigation(page)}<div class="breadcrumb"><span>Ferramentas</span><span>/</span><span>eMenu</span><span>/</span><strong>${esc(configPages[page][0])}</strong></div>${content}<p class="cfg-state-note">Demonstração: as alterações são salvas neste navegador e não alteram o EDS real.</p></main></div>`;
+}
+function cfgPlace(r){return `<section class="place-card"><span class="place-avatar">${r.logo?photo(r.logo):icon('catalog')}</span><div class="grow"><div class="row"><span class="place-name">${esc(r.name)}</span><span class="tag">Configurado</span></div><p>${esc(r.subtitle)}</p></div><div class="place-meta">Estabelecimento<strong>${select('restaurant',choiceRows(state.restaurants),r.id,'aria-label="Estabelecimento selecionado"')}</strong></div><s',htmlTable(['Tela','Utilização','Ações'],r.screens.map(s=>`<tr><td><div class="row">${icon('queue')}<strong>${esc(s.name)}</strong></div></td><td>${s.id===r.queueScreen?'<span class="tag">Fila geral</span>':esc(r.sectors.filter(x=>x.screen===s.id).map(x=>x.name).join(', ')||'Sem setor vinculado')}</td><td><div class="row">${btn('Editar','screen-form',{id:s.id,className:'tiny'})}<a class="button tiny" href="${screenHref(r,s.id)}" target="_blank" rel="noopener">Visualizar</a></div></td></tr>`).join('')))+`<section class="panel" style="margin-top:24px"><div class="panel-body spread"><div><h2>Tela da fila geral</h2><p class="subtle" style="margin-top:8px">Mostra os pedidos de todos os setores para retirada.</p></div><label class="field"><span>Tela selecionada</span>${select('queue-screen',choiceRows(r.screens),r.queueScreen)}</label></div></section>`;}
+function cfgBranding(r){return cfgHead('Estabelecimento e visual','Cuide da identidade do cardápio que seus c2><p>${p}</p><input class="link-field" value="${esc(url)}" readonly aria-label="Link: ${esc(t)}"><div class="row">${btn('Copiar link','copy',{value:url,symbol:'link'})}<a class="button primary" href="${esc(url)}" target="_blank" rel="noopener">Abrir</a></div></section>`).join('')}</div><div style="margin-top:24px">${cfgInfo('Nesta prévia, utilize os acessos de demonstração no portal. Dados novos ficam disponíveis entre abas deste mesmo navegador; não há integrenu','category-form','category-remove','product-form','product-toggle','catalog-order-save','catalog-order-cancel','staff-form','staff-toggle','sector-form','sector-remove','restaurant-menu','restaurant-form','screen-form','call-fee'];
+for(const key of cfgActions){const action=actions[key];actions[key]=(...args)=>isEDS?action(...args):notify('Os cadastros são configurados no EDS.');}
+actions['cfg-archive']=(r,id)=>{if(isEDS){const t=byId(r.tables,id);if(t)archiveTable(r,t);}};
+actions['cfg-preview']=(r,id,value)=>{cfgPreview=value;render();};
+actions['logout']=()=>{sessionStorage.removeItem('emenu-preview-member');location.hash='login';render();};
+actions['demo-login']=(r,id)=>{const m=byId(r.staff,id);if(m?.active)enterOperation(m,'orders');};
+actions['assume-table']=(r,id)=>{
+  const c=byId(r.checks,id),m=currentStaff(r);if(role==='cook'||!c||c.status!=='open'||!m)return;
+  if(c.staff===m.id)return notify('Você já é o responsável por esta mesa.');
+  confirmAction('Assumir atendimento',`Você ficará responsável pela ${tableName(r,c.table)}. O histórico da comanda será mantido.`,'Assumir mesa',()=>{c.staff=m.id;complete('Você assumiu o atendimento desta mesa.');},'primary');
 };
+actions['new-attendance-order']=(r,id)=>{
+  if(role==='cook')return;
+  const c=byId(r.checks,id);if(!c||c.status!=='open')return;
+  const products=r.products.filter(p=>p.active&&byId(r.categories,p.category));
+  if(!products.length)return notify('Nenhum produto disponível.');
+  showForm('Adicionar pedido',field('Produto',select('product',products.map(p=>[p.id,`${p.name} · ${money(p.price)}`]),products[0]?.id),'full')+field('Quantidade',input('quantity',1,'type="number" min="1" max="99" required'))+field('Observação',textarea('note'),'full'),data=>{
+    const p=byId(products,data.get('product')),q=Number(data.get('quantity'));if(!p||!Number.isInteger(q)||q<1||q>99)return modalError('Selecione um produto e uma quantidade válida.');
+    const sector=byId(r.categories,p.category)?.sector;if(!byId(r.sectors,sector))return modalError('Este produto está sem setor de preparo.');
+    r.orders.push({id:uid(),number:r.nextOrder++,check:c.id,sector,status:'new',created:now(),items:[{product:p.id,name:p.name,price:p.price,quantity:q,note:String(data.get('note')).trim()}]});
+    complete('Pedido enviado ao setor de preparo.');
+  },'Enviar pedido');
+};
+const priorTable=showTable;
+showTable=function(r,t){priorTable(r,t);if(isEDS)return;const c=r.checks.find(c=>c.table===t.id&&c.status==='open');if(c&&role!=='cook'){const foot=dialog.querySelector('.modal-foot');if(foot)foot.insertAdjacentHTML('afterbegin',btn('Assumir mesa','assume-table',{id:c.id})+btn('Adicionar pedido','new-attendance-order',{id:c.id}));}};
+const priorCheck=renderCheckDetail;
+renderCheckDetail=function(r,c){const body=priorCheck(r,c);if(isEDS||c.status!=='open'||role==='cook')return body;return body.replace('<div class="detail-grid">',`<div class="row" style="margin:14px 0">${btn('Assumir mesa','assume-table',{id:c.id})}${btn('Adicionar pedido','new-attendance-order',{id:c.id,className:'primary',symbol:'plus'})}</div><div class="detail-grid">`);};
+// Only the cook's assigned sectors are shown, also when an order URL is entered directly.
+const priorQueue=queueRows;
+queueRows=function(r,s){const rows=priorQueue(r,s);return role==='cook'&&!isEDS?rows.filter(o=>currentStaff(r)?.sectors.includes(o.sectorId)):rows;};
+const priorAdvance=advanceOrder;
+advanceOrder=function(r,o,next){if(!isEDS&&role==='cook'&&!currentStaff(r)?.sectors.includes(o.sector))return;priorAdvance(r,o,next);};
+// Preserve the approved operational header, navigation and full visual design.
+shell=function(r,page,inner){let html=operationalShell(r,page,inner);const m=currentStaff(r);html=html.replace(/<label class="role">[\s\S]*?<\/label>/,`<div class="role"><span class="avatar">${roles[role].initials}</span><span>${esc(m?.name||roles[role].name)} · ${roles[role].name}</span>${btn('Sair','logout',{className:'tiny quiet'})}</div>`);return html;};
+function enterOperation(m,page){sessionStorage.setItem('emenu-preview-member',m.id);sessionStorage.setItem('emenu-role',m.role);role=m.role;location.hash=roles[role].tabs.includes(page)?page:roles[role].start;render();}
+function renderLogin(r){
+  const active=r.staff.filter(m=>m.active);
+  return `<main style="min-height:100vh;display:grid;place-items:center;padding:24px"><section class="panel" style="width:min(100%,700px);overflow:hidden"><header style="background:var(--nav);color:white;padding:27px 30px"><div class="row">${icon('catalog')}<strong class="wordmark">eMenu</strong><span class="demo">Demonstração</span></div><h1 style="font-size:1.8rem;margin-top:22px">Vamos começar o atendimento.</h1><p style="margin-top:10px;color:#f0c7b8">${esc(r.name)} · Portal da equipe</p></header><div class="panel-body" style="padding:27px 30px"><form id="operation-login" class="fields"><h2>Entre com o acesso da sua equipe</h2><p class="subtle">Use o login cadastrado no EDS. Esta é uma prévia com dados fictícios.</p>${field('Login',input('login','','required autocomplete="username" placeholder="Seu login"'))}${field('Senha',input('password','','required type="password" autocomplete="current-password" placeholder="Sua senha de demonstração"'))}<p id="login-error" class="error" hidden></p>${submit('Entrar no eMenu')}</form><div style="border-top:1px solid var(--line);margin-top:25px;padding-top:23px"><h3>Explore um perfil de demonstração</h3><p class="subtle" style="margin:8px 0 14px">Os acessos de exemplo usam a senha <strong>demo123</strong>.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px">${active.map(m=>`<button class="button" data-action="demo-login" data-id="${esc(m.id)}" style="justify-content:flex-start;text-align:left"><span class="avatar">${roles[m.role].initials}</span><span>${esc(m.name)}<small style="display:block;margin-top:4px">${esc(roles[m.role].name)} · ${esc(m.login)}</small></span></button>`).join('')}</div></div><p class="small" style="line-height:1.6;margin-top:23px">Produtos, preços, equipe e configurações são gerenciados no EDS. Este portal reúne pedidos, mesas e atendimento.</p></div></section></main>`;
+}
 
-document.addEventListener('click',event=>{
-  const skip=event.target.closest('a.skip');
-  if (skip) {event.preventDefault();document.querySelector('#conteudo')?.focus();return;}
-  const button=event.target.closest('button[data-action]');
-  if (!button || button.disabled) return;
-  const {action,id,value}=button.dataset;
-  if (Object.hasOwn(actions,action)) actions[action](restaurant(),id,value);
-});
-
-document.addEventListener('change',event=>{
-  const {name,value}=event.target;
-  if (name==='role' && event.target.closest('.app-header') && Object.hasOwn(roles,value)) {
-    role=value;
-    sessionStorage.setItem('emenu-role',role);
-    if (!roles[role].tabs.includes(route.page)) navigate(`#${roles[role].start}`);
-    else render();
-  }
-  if (name==='sector-filter') {sectorFilter=value;render();}
-  if (name==='queue-sector') {queueSector=value;render();}
-  if (name==='restaurant' && isManager() && byId(state.restaurants,value)) {state.active=value;persist();}
-  if (name==='queue-screen' && isManager() && byId(restaurant().screens,value)) {restaurant().queueScreen=value;persist('Tela da fila geral atualizada.');}
-});
-
-document.addEventListener('input',event=>{
-  if (event.target.name!=='menu-search') return;
-  menuSearch=event.target.value;
-  const template=document.createElement('template');
-  template.innerHTML=renderClient(restaurant());
-  app.querySelector('#menu-results').replaceWith(template.content.querySelector('#menu-results'));
-});
-
-document.addEventListener('submit',event=>{
-  if (event.target.id!=='report-filter') return;
-  event.preventDefault();
-  const data=new FormData(event.target);
-  if (data.get('end')<data.get('start')) {
-    const error=event.target.querySelector('.error');
-    error.textContent='A data final precisa ser igual ou posterior à inicial.';
-    error.hidden=false;
+render=function(){
+  route=routeFromHash();const r=restaurant();
+  if(isEDS){
+    const key=location.hash.slice(1).split('?')[0],page=Object.hasOwn(configPages,key)?key:'overview';
+    const views={overview:cfgOverview,products:r=>cfgCatalog(r,'products'),categories:r=>cfgCatalog(r,'categories'),staff:cfgStaff,sectors:cfgSectors,tables:cfgTables,branding:cfgBranding,screens:cfgScreens,links:cfgLinks,preview:cfgCardPreview};
+    app.innerHTML=cfgShell(r,page,views[page](r));
+    if(['products','categories'].includes(page))bindCatalogPlaylists(r);
     return;
   }
-  reportStart=data.get('start');
-  reportEnd=data.get('end');
-  render();
+  if(route.page==='client'||route.page==='display')return operationalRender();
+  const m=currentStaff(r);
+  if(!m?.active||location.hash==='#login'){app.innerHTML=renderLogin(r);return;}
+  role=m.role;
+  if(role==='cook'){
+    // The original order page finds the first cook; present the signed-in cook first.
+    const i=r.staff.indexOf(m);if(i>0){r.staff.splice(i,1);r.staff.unshift(m);}
+  }
+  operationalRender();
+};
+
+document.addEventListener('change',e=>{
+  if(e.target.name==='cfg-mobile-page')location.hash=e.target.value;
+  if(e.target.name==='cfg-role'){cfgRole=e.target.value;render();}
+  if(e.target.closest('#cfg-branding')&&['accent','background'].includes(e.target.name)){
+    const form=e.target.form,preview=app.querySelector('.mini-preview');
+    if(preview){preview.style.background=form.elements.background.value;preview.querySelector('.mini-hero').style.background=form.elements.accent.value;}
+    e.target.nextElementSibling.textContent=e.target.value;
+  }
 });
-
-window.addEventListener('hashchange',()=>{
-  if (dialog.open) dialog.close();
-  const next=routeFromHash();
-  const pageChanged=next.page!==route?.page || next.id!==route?.id;
-  const detailChanged=next.detail!==route?.detail;
-  if (pageChanged) {menuSearch='';menuCategory='';}
-  render();
-  if (pageChanged || detailChanged) document.querySelector('#conteudo')?.focus({preventScroll:true});
-  window.scrollTo(0,0);
+document.addEventListener('input',e=>{if(e.target.name==='cfg-search'){const start=e.target.selectionStart;cfgSearch=e.target.value;render();const input=app.querySelector('[name="cfg-search"]');input.focus();input.setSelectionRange(start,start);}});
+document.addEventListener('submit',async e=>{
+  if(e.target.id==='operation-login'){
+    e.preventDefault();const data=new FormData(e.target),r=restaurant(),m=r.staff.find(s=>s.login.toLowerCase()===String(data.get('login')).trim().toLowerCase()),hash=await hashPassword(String(data.get('password'))),fallback=await hashPassword('demo123');
+    if(!m?.active||hash!==(m.passwordHash||fallback)){const error=app.querySelector('#login-error');error.textContent='Login ou senha de demonstração inválidos, ou acesso inativo.';error.hidden=false;return;}
+    enterOperation(m,'orders');
+  }
+  if(e.target.id==='cfg-branding'){
+    e.preventDefault();const data=new FormData(e.target),r=restaurant(),name=String(data.get('name')).trim(),fee=parsePrice(data.get('fee')),logo=String(data.get('logo')).trim(),image=data.get('logo-file');
+    const error=app.querySelector('#cfg-brand-error'),fail=text=>{error.textContent=text;error.hidden=false;};
+    if(!name||fee===null)return fail('Informe o nome e uma taxa válida.');
+    if(logo&&!safeImage(logo))return fail('Use uma URL HTTPS para a logomarca.');
+    const save=src=>{Object.assign(r,{name,subtitle:String(data.get('subtitle')).trim(),accent:allowedColor(data.get('accent'),menuPalette.accent),background:allowedColor(data.get('background'),menuPalette.background),callFee:fee,logo:src});persist('Configuração salva na demonstração.');};
+    if(image?.size){if(!['image/png','image/jpeg','image/webp'].includes(image.type)||image.size>2*1024*1024)return fail('Envie PNG, JPEG ou WebP de até 2 MB.');const reader=new FileReader();reader.onload=()=>save(reader.result);reader.readAsDataURL(image);}else save(logo||r.logo);
+  }
 });
+// Receive example edits across tabs without making requests to EDS.
 
-window.addEventListener('storage',event=>{
-  if (event.key!==storageKey) return;
-  Object.assign(state,getState());
-  catalogDraft=null;
-  if (dialog.open) {dialog.close();notify('A demonstração foi atualizada em outra aba.');}
-  render();
-});
+// Revision based on the read-only audit of 30/11/2026. Demonstration data only.
+delete configPages.branding;
+delete configPages.screens;
+Object.assign(labels,{qrcode:'QR Code','rss-list':'Lista RSS','rss-panel':'Painel RSS'});
+Object.assign(glyphs,{qrcode:glyphs.qr,'rss-list':glyphs.reports,'rss-panel':glyphs.queue});
+roles.manager.tabs=['overview','orders','tables','reservations','tabs','reports'];
+roles.waiter.tabs=['orders','tabs','qrcode'];
+roles.host.start='tables';
+roles.host.tabs=['tables','reservations','orders','rss-list','rss-panel'];
+roles.cook.tabs=['orders'];
+let qrSelection='';
+const workflowPortal=(hash='login')=>new URL('eMenu-Previa4.html#'+hash,location.href).href;
+const workflowCustomer=(r,code)=>new URL('eMenu-Previa4.html'+clientHref(r,code),location.href).href;
 
-let displayedMinute=clock();
-setInterval(()=>{
-  if (clock()===displayedMinute || dialog.open || document.activeElement?.matches('input,select,textarea')) return;
-  displayedMinute=clock();
-  if (['overview','tables','reservations'].includes(route?.page)) render();
-},15000);
+cfgTopNavigation=function(page){
+ const entries={overview:'Visão geral',products:'Produtos',categories:'Categorias',sectors:'Setores',tables:'Mesas',staff:'Funcionários',links:'Acessos e RSS',preview:'Prévia do cardápio'};
+ return `<nav class="cfg-tabs" aria-label="Áreas de configuração">${Object.entries(entries).map(([key,label])=>`<a href="#${key}" class="${key===page?'active':''}" ${key===page?'aria-current="page"':''}>${icon(configPages[key][1])}<span>${label}</span></a>`).join('')}</nav>`;
+};
+cfgPlace=function(r){return `<section class="place-card"><span class="place-avatar">${icon('catalog')}</span><div class="grow"><strong class="place-name">${esc(r.name)}</strong><p>Estabelecimento da demonstração</p></div><label class="place-meta">Estabelecimento${select('restaurant',choiceRows(state.restaurants),r.id,'aria-label="Estabelecimento selecionado"')}</label><div class="place-actions">${btn('Editar nome','restaurant-form',{symbol:'settings'})}</div></section>`;};
+cfgOverview=function(r){
+ const setup=[['Produtos do cardápio','Nome, descrição, preço, foto e disponibilidade.','products','catalog'],['Categorias','Organização do cardápio e setor responsável.','categories','catalog'],['Setores','Cadastro e situação dos setores de preparo.','sectors','queue'],['Mesas','Nomes das mesas do estabelecimento.','tables','tables'],['Funcionários','Nome, cargo, login e senha de demonstração.','staff','team']];
+ const stats=[['Produtos',r.products.length,'catalog'],['Categorias',r.categories.length,'catalog'],['Funcionários',r.staff.length,'team'],['Mesas',r.tables.filter(t=>!t.archived).length,'tables']];
+ const access=`<section class="panel access-panel"><div class="panel-body"><span class="access-icon">${icon('team')}</span><h2>O portal da sua equipe</h2><p class="subtle" style="margin-top:10px">Gerente, garçom, atendente e cozinheiro usam o mesmo portal. Cada perfil encontra os acessos de atendimento correspondentes ao seu cargo.</p><div class="access-roles">${Object.values(roles).map(v=>`<span>${esc(v.name)}</span>`).join('')}</div><a class="access-url" href="${workflowPortal()}" target="_blank" rel="noopener">${esc(workflowPortal().replace('https://',''))}</a><div class="row">${btn('Copiar link','copy',{value:workflowPortal(),symbol:'link'})}<a class="button primary" href="${workflowPortal()}" target="_blank" rel="noopener">Abrir portal</a></div></div></section>`;
+ return cfgHead('Seu eMenu, bem organizado','Cadastros no EDS. Pedidos e atendimento no portal da equipe.',btn('Novo estabelecimento','restaurant-form',{value:'new',symbol:'plus'})+`<a class="button primary" href="${workflowPortal('overview')}" target="_blank" rel="noopener">${icon('eye')}Prévia do eMenu</a>`)+cfgPlace(r)+`<section class="cfg-stats" aria-label="Resumo da configuração">${stats.map(([label,value,key])=>`<div class="cfg-stat"><span class="ico">${icon(key)}</span><div><small>${label}</small><strong>${value}</strong></div></div>`).join('')}</section><div class="cfg-columns"><div class="stack">${panel('Configuração do estabelecimento',`<div class="setup-list">${setup.map(([title,description,key,symbol])=>`<div class="setup-row"><span class="setup-check">${icon(symbol)}</span><div class="grow"><strong>${title}</strong><p>${description}</p></div><a href="#${key}">Gerenciar</a></div>`).join('')}</div>`)}${panel('Duas visualizações para acompanhar os pedidos',`<div class="panel-body stack"><p class="subtle">A Lista RSS mostra número, cliente e status. O Painel RSS organiza a fila em três colunas.</p><div class="row"><a class="button" href="${workflowPortal('rss-list')}" target="_blank" rel="noopener">Lista RSS</a><a class="button" href="${workflowPortal('rss-panel')}" target="_blank" rel="noopener">Painel RSS</a></div></div>`)}</div><div class="stack cfg-right">${access}${panel('Do cadastro ao atendimento',`<div class="panel-body"><div class="helper-row">${icon('catalog')}<div><strong>Configure no EDS</strong><p>Cadastre produtos, categorias, setores, mesas e funcionários.</p></div></div><div class="helper-row">${icon('orders')}<div><strong>A equipe atende no eMenu</strong><p>Comandas, reservas, preparo e acompanhamento de pedidos.</p></div></div></div>`)}</div></div>`;
+};
+cfgStaff=function(r){
+ const members=r.staff.filter(m=>(!cfgRole||m.role===cfgRole)&&normalize(`${m.name} ${m.login}`).includes(normalize(cfgSearch)));
+ const rows=members.map(m=>`<tr><td><div class="cfg-person"><span class="avatar">${esc(m.name.split(' ').map(x=>x[0]).slice(0,2).join(''))}</span><div><strong>${esc(m.name)}</strong><small>${esc(m.login)}</small></div></div></td><td>${roleBadge(m.role)}</td><td><div class="row">${btn('Editar','staff-form',{id:m.id,className:'tiny'})}${btn('Excluir','staff-remove',{id:m.id,className:'tiny quiet danger'})}</div></td></tr>`).join('');
+ return cfgHead('Funcionários e acessos','Cadastre nome, cargo, login e senha para acessar o portal.',btn('Novo funcionário','staff-form',{symbol:'plus',className:'primary'}))+`<section class="panel"><header class="panel-head spread"><div><h2>Equipe do estabelecimento</h2><p class="small">${r.staff.length} funcionários cadastrados</p></div>${cfgLink('links','Acessos da equipe')}</header><div class="cfg-toolbar"><label class="search">${icon('search')}<input name="cfg-search" type="search" value="${esc(cfgSearch)}" placeholder="Buscar nome ou login" aria-label="Buscar funcionários"></label><label class="row small">Cargo ${select('cfg-role',[['','Todos os cargos'],...Object.entries(roles).map(([id,v])=>[id,v.name])],cfgRole)}</label></div>${htmlTable(['Funcionário / login','Cargo','Ações'],rows)}</section><div style="margin-top:24px">${cfgPermissions()}</div>`;
+};
+cfgPermissions=function(){return panel('O que cada perfil encontra no portal',htmlTable(['Perfil','Acessos operacionais'],[['Gerente','Visão geral, pedidos, mesas, reservas, comandas e relatórios.'],['Garçom','Pedidos, Nova Comanda, Comandas e QR Code.'],['Atendente','Mesas e reservas, Pedidos, Lista RSS e Painel RSS.'],['Cozinheiro','Fila, Em Preparo e Finalizados.']].map(([name,description])=>`<tr><td><strong>${name}</strong></td><td>${description}</td></tr>`).join('')),'Os cadastros do estabelecimento ficam nesta configuração, separados do atendimento.');};
+cfgSectors=function(r){return cfgHead('Setores de preparo','Cadastre os nomes dos setores e organize o destino de cada categoria.',btn('Novo setor','sector-form',{symbol:'plus',className:'primary'}))+`<div class="cards-grid">${r.sectors.map(s=>`<section class="panel sector-card"><div class="spread"><span class="sector-icon">${icon('queue')}</span><span class="tag ${s.active===false?'cancelled':''}">${s.active===false?'Desativado':'Ativado'}</span></div><h2>${esc(s.name)}</h2><p>${r.categories.filter(c=>c.sector===s.id).length} categorias vinculadas</p><div class="tile-actions">${btn('Editar','sector-form',{id:s.id,className:'tiny'})}${btn(s.active===false?'Ativar':'Desativar','sector-toggle',{id:s.id,className:'tiny'})}${btn('Excluir','sector-remove',{id:s.id,className:'tiny quiet danger'})}</div></section>`).join('')}</div>`;};
+cfgTables=function(r){return cfgHead('Mesas do estabelecimento','Cadastre o nome de cada mesa. Reservas e comandas ficam no portal de atendimento.',btn('Nova mesa','table-form',{symbol:'plus',className:'primary'}))+panel('Mesas cadastradas',htmlTable(['Mesa','Cadastro','Ações'],r.tables.map(t=>`<tr><td><strong>${esc(t.name)}</strong></td><td><span class="tag ${t.archived?'cancelled':''}">${t.archived?'Arquivada':'Ativa'}</span></td><td><div class="row">${btn('Editar','table-form',{id:t.id,className:'tiny'})}${btn(t.archived?'Reativar':'Arquivar','cfg-archive',{id:t.id,className:'tiny quiet'})}</div></td></tr>`).join('')));};
+cfgLinks=function(r){
+ const cards=[['Portal da equipe','Entrada para os perfis de demonstração. Os cadastros permanecem no EDS.',workflowPortal(),'team'],['Cardápio do cliente','Consulta dos produtos, carrinho e pedidos do cliente.',workflowCustomer(r),'catalog'],['Lista RSS','Lista com número do pedido, cliente e status.',workflowPortal('rss-list'),'reports'],['Painel RSS','Pedidos separados em Fila, Preparando e Pronto.',workflowPortal('rss-panel'),'queue']];
+ return cfgHead('Acessos e visualizações','Cardápio, portal da equipe e duas saídas distintas para acompanhar os pedidos.')+`<div class="cards-grid">${cards.map(([title,text,url,key])=>`<section class="panel link-card">${icon(key)}<h2>${title}</h2><p>${text}</p><input class="link-field" value="${esc(url)}" readonly aria-label="Link: ${title}"><div class="row">${btn('Copiar link','copy',{value:url,symbol:'link'})}<a class="button primary" href="${esc(url)}" target="_blank" rel="noopener">Abrir</a></div></section>`).join('')}</div>`;
+};
+cfgCardPreview=function(r){return cfgHead('Prévia do cardápio','Veja o cardápio do cliente com os produtos e categorias cadastrados.',`<a class="button primary" href="${workflowCustomer(r)}" target="_blank" rel="noopener">${icon('eye')}Abrir cardápio</a>`)+`<section class="panel"><header class="panel-head spread"><h2>Cardápio de ${esc(r.name)}</h2><div class="row">${btn('Celular','cfg-preview',{value:'mobile',className:cfgPreview==='mobile'?'primary':''})}${btn('Computador','cfg-preview',{value:'desktop',className:cfgPreview==='desktop'?'primary':''})}</div></header><div class="preview-stage ${cfgPreview}"><iframe title="Prévia do cardápio do cliente" src="${workflowCustomer(r)}"></iframe></div></section>`;};
 
-if (!localStorage.getItem(storageKey)) writeState(state);
+// Forms reflect the fields confirmed in the current configuration.
+staffForm=function(r,id){
+ if(!isEDS)return;const m=byId(r.staff,id);
+ const fields=field('Nome do funcionário',input('name',m?.name,'required maxlength="65"'),'full')+field('Cargo',select('role',Object.entries(roles).map(([key,v])=>[key,v.name]),m?.role||'waiter'))+field('Login',input('login',m?.login,'required maxlength="90" autocomplete="off"'))+field(m?'Nova senha de demonstração (opcional)':'Senha de demonstração',input('password','','type="password" minlength="6" autocomplete="new-password" '+(m?'':'required'))+'<small>Use somente uma senha fictícia.</small>','full');
+ showForm(m?'Editar funcionário':'Novo funcionário',fields,async data=>{const name=String(data.get('name')).trim(),login=String(data.get('login')).trim().toLowerCase(),selectedRole=String(data.get('role'));if(!name||!login||r.staff.some(s=>s!==m&&s.login.toLowerCase()===login))return modalError('Informe o nome e um login que ainda não esteja em uso.');const values={name,login,role:selectedRole,active:true,sectors:[]};const password=String(data.get('password'));if(password)values.passwordHash=await hashPassword(password);if(m)Object.assign(m,values);else r.staff.push({id:uid(),...values});complete('Funcionário salvo nesta demonstração.');});
+};
+sectorForm=function(r,id){if(!isEDS)return;const s=byId(r.sectors,id);showForm(s?'Editar setor':'Novo setor',field('Nome do setor',input('name',s?.name,'required maxlength="55"'),'full'),data=>{const name=String(data.get('name')).trim();if(!name||r.sectors.some(x=>x!==s&&normalize(x.name)===normalize(name)))return modalError('Informe um nome de setor que ainda não esteja em uso.');if(s)s.name=name;else r.sectors.push({id:uid(),name,active:true});complete('Setor salvo nesta demonstração.');});};
+tableForm=function(r,id){if(!isEDS)return;const t=byId(r.tables,id);showForm(t?'Editar mesa':'Nova mesa',field('Nome da mesa',input('name',t?.name,'required maxlength="45"'),'full'),data=>{const name=String(data.get('name')).trim();if(!name||r.tables.some(x=>x!==t&&normalize(x.name)===normalize(name)))return modalError('Informe um nome de mesa que ainda não esteja em uso.');if(t)t.name=name;else r.tables.push({id:uid(),name,seats:99,archived:false});complete('Mesa salva nesta demonstração.');});};
+restaurantForm=function(r,creating){if(!isEDS)return;showForm(creating?'Novo estabelecimento':'Editar nome do estabelecimento',field('Nome do estabelecimento',input('name',creating?'':r.name,'required maxlength="70"'),'full'),data=>{const name=String(data.get('name')).trim();if(!name||state.restaurants.some(x=>x!==r&&normalize(x.name)===normalize(name)))return modalError('Informe um nome que ainda não esteja em uso.');if(creating){const created=makeRestaurant(uid(),name);state.restaurants.push(created);state.active=created.id;}else r.name=name;complete('Estabelecimento salvo nesta demonstração.');});};
+actions['staff-form']=(r,id)=>staffForm(r,id);
+actions['sector-form']=(r,id)=>sectorForm(r,id);
+actions['table-form']=(r,id)=>tableForm(r,id);
+actions['restaurant-form']=(r,id,value)=>restaurantForm(r,value==='new');
+actions['staff-remove']=(r,id)=>{if(!isEDS)return;const m=byId(r.staff,id);if(!m)return;if(r.checks.some(c=>c.staff===id&&c.status==='open'))return notify('Este funcionário está vinculado a uma comanda aberta.');confirmAction('Excluir funcionário',`Excluir o cadastro de demonstração de ${m.name}?`,'Excluir',()=>{r.staff=r.staff.filter(x=>x.id!==id);complete('Funcionário excluído da demonstração.');});};
+actions['sector-toggle']=(r,id)=>{if(!isEDS)return;const s=byId(r.sectors,id);if(s){s.active=s.active===false;persist('Situação do setor atualizada na demonstração.');}};
+actions['screen-form']=actions['call-fee']=actions['restaurant-menu']=()=>notify('Use os cadastros disponíveis na configuração do EDS.');
+
+// Operational navigation and actions, with no product/staff configuration.
+checkForm=function(r,tableId){
+ if(!managesChecks())return;const available=r.tables.filter(t=>!t.archived&&!r.checks.some(c=>c.table===t.id&&c.status==='open'));
+ if(!available.length)return notify('Nenhuma mesa está disponível para uma nova comanda.');
+ const fields=field('Nome do cliente',input('name','','required maxlength="60"'),'full')+field('CPF do cliente (opcional)',input('cpf','','inputmode="numeric" maxlength="14"'),'full')+field('Mesa da comanda',select('table',placeholderOption('Selecione a mesa',available),tableId,'required'),'full');
+ showForm('Nova Comanda',fields,data=>{const t=byId(available,data.get('table'));if(!t||r.checks.some(c=>c.table===t.id&&c.status==='open'))return modalError('Selecione uma mesa disponível.');const name=String(data.get('name')).trim();if(!name)return modalError('Informe o nome do cliente.');const m=currentStaff(r);const c={id:uid(),code:String(r.nextCheck++),table:t.id,name,cpf:String(data.get('cpf')).trim(),staff:m?.role==='waiter'?m.id:'',status:'open',opened:now()};r.checks.push(c);complete('Comanda criada na demonstração.');navigate('#comanda?id='+encodeURIComponent(c.id));},'Confirmar');
+};
+actions['check-form']=checkForm;
+const workflowTicket=ticket;
+ticket=function(r,o,interactive){let html=workflowTicket(r,o,interactive);if(role==='cook')html=html.replace('Marcar pronto','Finalizado');return html;};
+queueRows=priorQueue;
+advanceOrder=priorAdvance;
+renderOrders=function(r){
+ const all=r.orders.filter(o=>o.status!=='cancelled');
+ const columns=role==='cook'?[['Fila',['new']],['Em Preparo',['preparing']],['Finalizados',['ready']]]:role==='waiter'||role==='host'?[['Pedidos',['new','preparing']],['Aguardando',['ready']],['Entregues',['delivered']]]:[['Recebidos',['new']],['Em preparo',['preparing']],['Prontos',['ready']]];
+ const lane=([title,statuses])=>{const orders=all.filter(o=>statuses.includes(o.status));return `<section class="column"><div class="column-head"><span>${title}</span><span class="amount">${orders.length}</span></div>${orders.map(o=>ticket(r,o,true)).join('')||'<p class="empty-lane">Sem pedidos</p>'}</section>`;};
+ const calls=role==='waiter'||role==='manager'?r.calls.filter(c=>c.status==='open'):[];
+ return pageHead(role==='cook'?'Preparo dos pedidos':'Pedidos',role==='cook'?'Acompanhe a fila e avance cada pedido conforme o preparo.':'Consulte os pedidos, acompanhe a cozinha e confirme as entregas.',role==='waiter'?btn('Nova Comanda','check-form',{symbol:'plus',className:'primary'}):'')+(calls.length?panel('Chamados de garçom',calls.map(c=>`<div class="list-row"><div><h3>${esc(tableName(r,c.table))}</h3><p class="small">Chamado às ${timeLabel(c.created)}</p></div>${btn('Concluir atendimento','handle-call',{id:c.id,className:'tiny'})}</div>`).join('')):'')+`<section class="panel workflow-board"><div class="board">${columns.map(lane).join('')}</div></section>`;
+};
+renderTables=function(r){return pageHead('Mesas','Consulte a ocupação e acesse o atendimento da mesa.')+`<div class="tiles">${r.tables.filter(t=>!t.archived).map(t=>`<article class="panel tile"><div class="spread"><h2>${esc(t.name)}</h2>${tag(tableStatus(r,t))}</div><div class="tile-actions">${btn('Ver mesa','table-detail',{id:t.id,symbol:'eye',className:'tiny'})}</div></article>`).join('')||empty('Nenhuma mesa cadastrada neste estabelecimento.')}</div>`;};
+showTable=function(r,t){
+ const c=r.checks.find(c=>c.table===t.id&&c.status==='open');const reservations=r.reservations.filter(res=>res.table===t.id&&['confirmed','arrived'].includes(currentReservation(res)));
+ let actions='';if(c&&managesChecks())actions=btn('QR Code','qr',{id:c.id,symbol:'qr'})+link('Ver comanda','#comanda?id='+encodeURIComponent(c.id),'tabs','primary')+btn('Assumir mesa','assume-table',{id:c.id})+btn('Adicionar pedido','new-attendance-order',{id:c.id});if(!c&&!t.archived&&managesChecks())actions=btn('Nova Comanda','check-form',{id:t.id,symbol:'plus',className:'primary'});if(!t.archived&&canReserve())actions+=btn('Nova Reserva','reservation-form',{value:t.id,symbol:'reservations'});
+ openModal(t.name,`<div class="spread">${tag(tableStatus(r,t))}</div>${c?`<div class="summary"><strong>${esc(c.name)}</strong><p class="small">Comanda ${esc(c.code)}</p></div>`:''}${reservations.map(res=>`<div class="spread"><span>${esc(res.name)} · ${dateLabel(res.date)} ${esc(res.start)}</span>${btn('Ver reserva','reservation-detail',{id:res.id,className:'tiny'})}</div>`).join('')}`,actions);
+};
+const workflowChecks=renderChecks;
+renderChecks=function(r){return workflowChecks(r).replace('Acompanhe os pedidos entregues e finalize o pagamento.','Acompanhe os pedidos e o atendimento de cada comanda.').replace('Abrir comanda','Nova Comanda');};
+
+function workflowQr(r){
+ const checks=r.checks.filter(c=>c.status==='open');const chosen=byId(checks,qrSelection);const url=workflowCustomer(r,chosen?.code);
+ return pageHead('QR Code','Compartilhe o cardápio geral ou o acesso de uma comanda.')+`<section class="panel panel-body workflow-qr"><div class="stack"><label class="field">Acesso ${select('workflow-qr',[['','Cardápio geral'],...checks.map(c=>[c.id,tableName(r,c.table)+' · Comanda '+c.code])],chosen?.id||'')}</label><p class="subtle">${chosen?'O cliente acessa o cardápio vinculado a esta comanda.':'O cliente consulta os produtos e informa sua comanda ao fazer o pedido.'}</p><input class="link-field" value="${esc(url)}" readonly aria-label="Link do cardápio"><div class="row">${btn('Copiar link','copy',{value:url,symbol:'link'})}<a class="button primary" href="${esc(url)}" target="_blank" rel="noopener">Abrir cardápio</a></div></div><div class="qr-block"><canvas id="workflow-qr-canvas" class="qr-img" role="img" aria-label="QR Code do cardápio"></canvas><p class="small">Leia com a câmera do celular.</p></div></section>`;
+}
+function workflowRss(r,mode){
+ const orders=r.orders.filter(o=>['new','preparing','ready'].includes(o.status));const customer=o=>byId(r.checks,o.check)?.name||'Cliente';const names={new:'Fila',preparing:'Preparando',ready:'Pronto'};
+ const content=mode==='rss-list'?htmlTable(['Nº','Cliente','Status'],orders.map(o=>`<tr><td><strong>${o.number}</strong></td><td>${esc(customer(o))}<small class="rss-table-name">${esc(tableName(r,byId(r.checks,o.check)?.table))}</small></td><td><span class="tag ${o.status}">${names[o.status]}</span></td></tr>`).join('')):`<div class="rss-columns">${[['new','Fila'],['preparing','Preparando'],['ready','Pronto']].map(([status,label])=>`<section class="rss-column ${status}"><header><h2>${label}</h2><span>${orders.filter(o=>o.status===status).length}</span></header><div class="rss-items">${orders.filter(o=>o.status===status).map(o=>`<article><strong>#${o.number}</strong><h3>${esc(customer(o))}</h3><p>${esc(tableName(r,byId(r.checks,o.check)?.table))}</p></article>`).join('')||'<p class="empty-lane">Sem pedidos</p>'}</div></section>`).join('')}</div>`;
+ return `<div class="rss-page"><header class="rss-header"><a class="clientbrand" href="#orders">${icon('catalog')}eMenu</a><strong>${esc(r.name)}</strong><span class="demo">Demonstração</span><a class="button" href="#orders">Voltar ao atendimento</a></header><main id="conteudo" class="rss-main"><div class="pagehead"><h1>${labels[mode]}</h1><p class="subtle">${mode==='rss-list'?'Número do pedido, cliente e situação do preparo.':'Acompanhe a evolução dos pedidos nas três colunas.'}</p><div class="row rss-actions"><a class="button ${mode==='rss-list'?'primary':''}" href="#rss-list">Lista RSS</a><a class="button ${mode==='rss-panel'?'primary':''}" href="#rss-panel">Painel RSS</a>${btn('Copiar link','copy',{value:workflowPortal(mode),symbol:'link'})}</div></div><section class="${mode==='rss-list'?'panel':''}">${content}</section></main></div>`;
+}
+shell=function(r,page,inner){
+ let html=operationalShell(r,page,inner);const extra=role==='waiter'?`<button class="navlink" data-action="check-form">${icon('plus')}Nova Comanda</button>`:'';
+ const navigation=roles[role].tabs.map(key=>navLink(key,page)+(key==='orders'?extra:'')).join('');
+ html=html.replace(/(<nav class="app-nav"[^>]*>)[\s\S]*?(<\/nav>)/,(_,start,end)=>start+navigation+end);
+ html=html.replace('</label><a class="button client-shortcut"','</label>'+btn('Sair','logout',{className:'tiny quiet'})+'<a class="button client-shortcut"');return html;
+};
+function workflowMember(r){let m=currentStaff(r);if(!m?.active){m=r.staff.find(s=>s.active&&s.role===role)||r.staff.find(s=>s.active);if(m){sessionStorage.setItem('emenu-preview-member',m.id);sessionStorage.setItem('emenu-role',m.role);}}return m;}
+actions['demo-login']=(r,id)=>{const m=byId(r.staff,id);if(m?.active)enterOperation(m,roles[m.role].start);};
+render=function(){
+ route=routeFromHash();const r=restaurant();dialog.classList.toggle('client-theme',route.page==='client');
+ if(isEDS){const key=location.hash.slice(1).split('?')[0],page=Object.hasOwn(configPages,key)?key:'overview';const views={overview:cfgOverview,products:r=>cfgCatalog(r,'products'),categories:r=>cfgCatalog(r,'categories'),staff:cfgStaff,sectors:cfgSectors,tables:cfgTables,links:cfgLinks,preview:cfgCardPreview};app.innerHTML=cfgShell(r,page,views[page](r));if(['products','categories'].includes(page))bindCatalogPlaylists(r);return;}
+ if(route.page==='client'||route.page==='display')return operationalRender();
+ if(['rss-list','rss-panel'].includes(route.page)){app.innerHTML=workflowRss(r,route.page);return;}
+ if(location.hash==='#login'){app.innerHTML=renderLogin(r);return;}
+ const m=workflowMember(r);if(!m){app.innerHTML=renderLogin(r);return;}role=m.role;
+ const allowed=[...roles[role].tabs,...(role==='host'?['tabs']:[])];const page=allowed.includes(route.page)?route.page:roles[role].start;route={...route,page};
+ const views={overview:renderOverview,orders:renderOrders,tables:renderTables,reservations:renderReservations,tabs:renderChecks,reports:renderReports,qrcode:workflowQr};
+ app.innerHTML=shell(r,page,views[page](r));if(page==='qrcode'){const c=byId(r.checks,qrSelection);const canvas=document.getElementById('workflow-qr-canvas');if(!drawDemoQr(workflowCustomer(r,c?.code),canvas))canvas.hidden=true;}
+};
+document.addEventListener('change',e=>{if(e.target.name==='role'&&e.target.closest('.app-header')){const m=restaurant().staff.find(s=>s.active&&s.role===e.target.value);if(m)sessionStorage.setItem('emenu-preview-member',m.id);}if(e.target.name==='workflow-qr'){qrSelection=e.target.value;render();}},true);
+if(!localStorage.getItem(storageKey))writeState(state);
 render();
-
-</script>
-</body>
-</html>
+</script></body></html>
