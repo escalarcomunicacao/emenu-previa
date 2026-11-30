@@ -2,10 +2,12 @@
 
 Configuração: https://escalarcomunicacao.github.io/emenu-previa/
 
-Operação: https://escalarcomunicacao.github.io/emenu-previa/eMenu-Previa4.html#overview
+Simulação de entrada pelo EDS: https://escalarcomunicacao.github.io/emenu-previa/eMenu-Previa4.html#login
 
-Atualização de 30/11/2026: cadastros separados da operação, menus por cargo, Nova Comanda, QR Code, Lista RSS e Painel RSS distintos. Navegação superior, sem menu lateral. Formulários simplificados conforme levantamento do sistema atual. Os dois arquivos operacionais possuem o mesmo conteúdo.
+Garçom incorpora mesas/reservas, Lista RSS e Painel RSS. Gerente, Garçom e Cozinheiro são os três cargos da proposta. Cada pessoa preserva seu acesso individual.
 
-Dados fictícios e armazenamento local no navegador. Nenhuma conexão com o EDS real. O acesso próprio do gerente não pôde ser validado devido ao erro do sistema atual; a organização operacional desse perfil é uma proposta.
+O login real continua em https://eds.managerds.tv.br/login. A prévia simula esse fluxo com dados fictícios, sem conexão ao EDS. Exemplo: rafael@brasa.example / demo123.
 
-Publicação apenas neste repositório de prévias, na main, sem PRs.
+Menu superior, sem menu lateral. Os dois arquivos operacionais possuem o mesmo conteúdo. Dados armazenados somente no navegador.
+
+Publicação na main deste repositório exclusivo de prévias, sem PRs. Nenhuma alteração no EDS real ou no NovoGerenciador.
